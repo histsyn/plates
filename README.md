@@ -516,3 +516,16 @@ All four plates were eye-read at their final bytes during the §6B pass of
 boxes were re-seated on a fine-grid line map and the re-made plate re-entered
 the gate — md5 before/after confirms the other three untouched); the box data
 lives in the thread's `images/<stem>.boxes.json`.
+## HappyValleyCemetery — 跑馬地 / 黃泥涌 / Happy Valley: the three names of one ground, 1841–1941
+
+| file | what it shows | source | credit / licence |
+|---|---|---|---|
+| `images/plate_1855_pairing_hl.jpg` | *Hongkong Government Gazette*, New Series Vol. I No. 10, 8 Sept 1855 — the bilingual land-sale notice: the EN table row "Wongneichung West." and the ZH notice-body column 在黃泥涌西 — the thread's earliest one-document pairing of the two forms | https://hkintexts.histsyn.com/image-page/1447429 | *Hongkong Government Gazette*, 8 Sept 1855; hkintexts image series, accessed 29 Nov 2026. Public record. |
+| `images/plate_1881_races_hl.jpg` | *Hongkong Government Gazette* No. 38, 5 Feb 1881, p. 59 — the Races Police Rules, one notice carrying both forms: EN "being the days fixed for the Races at Wong-nai-ch'ung" (two printed lines) and the ZH column run 在黃泥涌鬥馬 (6 characters, pitch-counted) | https://hkintexts.histsyn.com/image-page/1504740 | *Hongkong Government Gazette*, 5 Feb 1881, p. 59; hkintexts image series, accessed 29 Nov 2026. Public record. |
+| `images/plate_1878_bluebook_hl.jpg` | *Blue Book* 1878, p. 220 — the education report's grant list pairing: EN "teaching, viz.:—Wong-nai-ch'ung," and the ZH column run 黃坭涌 (3 characters; the 坭 form in the government's own bilingual print) | https://hkintexts.histsyn.com/image-page/2185984 | *Blue Book* 1878, p. 220; hkintexts image series, accessed 29 Nov 2026. Public record. |
+| `images/plate_1926_ksyp_hl.jpg` | 《工商日報》, 1 Apr 1926, p. 11 — 「跑馬地更爲廣闊」 (7 characters): the Chinese-language press stratum's day one for the name 跑馬地, in the Fanling race-club item | https://hkintexts.histsyn.com/image-page/213600 | 《工商日報》 1 Apr 1926, p. 11; hkintexts image series, accessed 29 Nov 2026. Public record. |
+
+All four plates were eye-read at their final bytes during the §6B pass of
+29 November 2026 (P1/P4 byte-identical after re-paint; P2/P3 re-seated on
+measured ink and re-read); the box data lives in the thread's
+`images/<stem>.boxes.json`.

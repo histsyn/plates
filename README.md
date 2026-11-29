@@ -485,3 +485,19 @@ thread's `images/<stem>.boxes.json`.
 All four plates were eye-read at their final bytes during the §6B pass of
 28 November 2026 (bytes identical on copy, md5 checked); the box data lives in
 the thread's `images/<stem>.boxes.json`.
+
+## Beaches — 淺水灣：南岸海灘與兩個名字，1841–1941
+
+| file | what it shows | source | credit / licence |
+|---|---|---|---|
+| `images/plate_1856_pairing_hl.jpg` | *Hongkong Government Gazette*, No. 56, 26 July 1856, p. 81 — the quarry-licence division notice: the English line "…in a line South towards Middle Island…" and, in the same issue's Chinese column, the vertical run 「掃桿舖石橋以東至深水灣中洲作爲東一段」; the frames mark the English clause (1 box, one printed line) and the 5 characters of 深水灣中洲 (1 box, characters) | https://hkintexts.histsyn.com/image-page/1447606 | *Hongkong Government Gazette*, 26 July 1856, No. 56, p. 81; hkintexts image series, accessed 28 Nov 2026. Public record. |
+| `images/plate_1886_en_rbl44_hl.jpg` | *Hongkong Government Gazette*, 12 June 1886, Notification No. 220 — the Rural Building Lot No. 44 sale table: "Rural Building Lot No. 44. / Deep Water Bay," with the survey figures 421,695 sq ft, $500 p.a., $2,460 upset; the frame marks the LOCALITY cell "Deep Water Bay," (1 box) | https://hkintexts.histsyn.com/image-page/1530131 | *Hongkong Government Gazette*, 12 June 1886, No. 220; hkintexts image series, accessed 28 Nov 2026. Public record. |
+| `images/plate_1886_zh_rbl44_hl.jpg` | the same issue's Chinese column — 「冊錄村落地段第四十四號坐落深水灣」 with the same figures 四十二萬一千六百九十五方尺／五百圓／二千四百六十圓; the frame marks the 5 characters of 坐落深水灣 (1 box, characters) | https://hkintexts.histsyn.com/image-page/1530137 | *Hongkong Government Gazette*, 12 June 1886, Chinese column; hkintexts image series, accessed 28 Nov 2026. Public record. |
+| `images/plate_1893_pwd29_hl.jpg` | *Hongkong Government Gazette*, 25 March 1893, Report of the Director of Public Works for 1892, printed ¶29: "The Bridges at Deep Water Bay and Tsin-shui-wan … have been reconstructed of iron and concrete"; the frame marks the two printed lines carrying the sentence (1 box, 2 lines) | https://hkintexts.histsyn.com/image-page/1541085 | *Hongkong Government Gazette*, 25 March 1893, PWD annual report; hkintexts image series, accessed 28 Nov 2026. Public record. |
+| `images/plate_1898_gun_notice_hl.jpg` | *Hongkong Government Gazette*, 1898, p. 106 — the Chinese gun-practice notice: 「在深水灣操演快鎗其鎗口向黃坭涌坳隣近□南方開放」, 23 type slots from 在 to 放, the □ marking the one worn slot between 近 and 南; the frame marks the run (1 box, 23 characters) | https://hkintexts.histsyn.com/image-page/1547947 | *Hongkong Government Gazette*, 1898, p. 106; hkintexts image series, accessed 29 Nov 2026. Public record. |
+| `images/plate_1935_no242_hl.jpg` | *Hongkong Government Gazette*, No. 242, 22 March 1935 — the old Beach Road closure through R.B.L. No. 368: the English line "portion of the old Beach Road … at Repulse Bay." and the Chinese column's 「淺水灣」; the frames mark the English line (1 box, one line) and the 3 characters of 淺水灣 (1 box, characters) | https://hkintexts.histsyn.com/image-page/1499948 | *Hongkong Government Gazette*, 22 March 1935, No. 242; hkintexts image series, accessed 28 Nov 2026. Public record. |
+| `images/plate_1941_streets_hl.jpg` | *Hongkong Government Gazette*, 1941, the house-numbering list — the bilingual row "REPULSE BAY ROAD. 淺水灣道 R.B.L.416"; the frames mark the English street name (1 box) and the 4 characters of 淺水灣道 (1 box, characters) | https://hkintexts.histsyn.com/image-page/1533348 | *Hongkong Government Gazette*, 1941, house numbering, p. 198; hkintexts image series, accessed 29 Nov 2026. Public record. |
+
+All seven plates were eye-read at their final bytes during the §6B pass of
+29 November 2026 (md5 checked on copy); the box data lives in the thread's
+`images/<stem>.boxes.json`.

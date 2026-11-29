@@ -501,3 +501,18 @@ the thread's `images/<stem>.boxes.json`.
 All seven plates were eye-read at their final bytes during the §6B pass of
 29 November 2026 (md5 checked on copy); the box data lives in the thread's
 `images/<stem>.boxes.json`.
+
+## HoKai — 何啟 Sir Kai Ho Kai (1859–1914): the colony's leading Chinese professional man
+
+| file | what it shows | source | credit / licence |
+|---|---|---|---|
+| `images/plate_marriage_1882.jpg` | *China Mail*, 31 January 1882, p.2 — the marriage notice: "On the 13th December, 1881, at the Upper Norwood Congregational Church, Surrey … HO KAI, M.B., C.M., M.R.C.S. of St. Thomas's Hospital, and Barrister-at-Law, Lincoln's Inn … to ALICE, eldest Daughter of the late John Walkden"; the frames mark the date line (the scan reads **13th**, the text-series OCR's "19th" is wrong) and the groom's name line | https://hkintexts.histsyn.com/image-page/1195826 | *China Mail*, 31 Jan 1882, p.2; hkintexts image series, accessed 28 Nov 2026. Public record. |
+| `images/plate_dc1885_bilingual.jpg` | *Directory & Chronicle* 1885, printed p. 295 — the bilingual directory entry: 「何啟大律師」 / "Ho Kai tai lut sze." / "Ho Kai, M.B., C.M., M.R.C.S. Eng., barrister-at-law, 16, Bank Buildings"; the frames mark the Chinese name, its romanization and the two English lines — one document carrying both forms (the pairing instrument) | https://hkintexts.histsyn.com/image-page/904291 | *Directory & Chronicle for China, Japan &c.*, 1885, p. 295; hkintexts image series, accessed 28 Nov 2026. Public record. |
+| `images/plate_gaz1896_warrant.jpg` | *Hong Kong Government Gazette*, 8 February 1896, G.N. 34 (top) and its Chinese page of 22 February 1896, printed p. 190 (bottom) — the Tung Wah Hospital Commission warrant: the five commissioners in English (1 Lockhart / 2 Chater / 3 Whitehead / 4 HO KAI / 5 Thomson) and the Chinese columns (一 主席輔政使司駱檄 / 二 車打 / 三 韋歇 / 四 何啟 / 五 …); frames on lines 1/3/4 and the matching columns — the lists correspond position for position | https://hkintexts.histsyn.com/image-page/1544487 · https://hkintexts.histsyn.com/image-page/1544611 | *Hongkong Government Gazette*, 8 & 22 Feb 1896; hkintexts image series, accessed 28 Nov 2026. Public record. |
+| `images/plate_cm_obit_1914.jpg` | *China Mail*, 21 July 1914, p.6 — the death page: the framed halftone portrait above the headline "DEATH OF SIR KAI HO KAI, C.M.G." (the thread's one likeness — a coarse 1914 halftone; the beard and the high-collared Chinese dress read, the fine detail does not), and the obituary column with the last-day lines "was one of a party of bathers at Junk Bay." / "residence, No. 45b Robinson Road, he had" / "Sir Kai Ho Kai was only 55 years old." | https://hkintexts.histsyn.com/image-page/1719863 | *China Mail*, 21 Jul 1914, p.6; hkintexts image series, accessed 28 Nov 2026. Public record. |
+
+All four plates were eye-read at their final bytes during the §6B pass of
+29 November 2026 (external-reader transcripts; the obituary plate's two manual
+boxes were re-seated on a fine-grid line map and the re-made plate re-entered
+the gate — md5 before/after confirms the other three untouched); the box data
+lives in the thread's `images/<stem>.boxes.json`.

@@ -1,0 +1,67 @@
+{
+ "source": "China Mail, 21 Jul 1914, p.6 (image id 1719863)",
+ "panels": [
+  {
+   "img": 1719863,
+   "crop": [
+    2595,
+    460,
+    3050,
+    910
+   ],
+   "boxes": []
+  },
+  {
+   "img": 1719863,
+   "crop": [
+    2430,
+    898,
+    3230,
+    988
+   ],
+   "boxes": []
+  },
+  {
+   "img": 1719863,
+   "crop": [
+    2378,
+    1105,
+    2852,
+    1612
+   ],
+   "boxes": [
+    {
+     "label": "was one of a party of bathers at Junk Bay.",
+     "ocr_box": 118,
+     "crop_xyxy": [
+      19.5,
+      128.3,
+      445.5,
+      167
+     ]
+    },
+    {
+     "label": "residence, No. 45b Robinson Road, he had",
+     "ocr_box": null,
+     "crop_xyxy": [
+      5,
+      240,
+      469,
+      277
+     ]
+    },
+    {
+     "label": "Sir Kai Ho Kai was only 55 years old.",
+     "ocr_box": null,
+     "crop_xyxy": [
+      5,
+      300,
+      469,
+      338
+     ]
+    }
+   ]
+  }
+ ],
+ "gate": "external read 2026-11-29 (re-made plate, boxes re-seated on the fine-grid line map): each box covers exactly one line, no straddling; 45b confirmed (10x zoom: the b's ascender visible; '450' reading refuted)"
+}

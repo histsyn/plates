@@ -1,0 +1,53 @@
+{
+ "source": "Directory & Chronicle 1885, printed p.295 (image id 904291)",
+ "crop": [
+  805,
+  675,
+  1525,
+  935
+ ],
+ "scale": 2,
+ "boxes": [
+  {
+   "label": "何啟大律師",
+   "ocr_box": null,
+   "crop_xyxy": [
+    210,
+    15,
+    505,
+    75
+   ]
+  },
+  {
+   "label": "Ho Kai tai lut sze.",
+   "ocr_box": 29,
+   "crop_xyxy": [
+    235,
+    70,
+    481,
+    107
+   ]
+  },
+  {
+   "label": "Ho Kai, M.B., C.M., M.R.C.S. Eng., bar-",
+   "ocr_box": 31,
+   "crop_xyxy": [
+    28,
+    103,
+    684,
+    159
+   ]
+  },
+  {
+   "label": "rister-at-law, 16, Bank Buildings",
+   "ocr_box": 33,
+   "crop_xyxy": [
+    62,
+    144,
+    583,
+    193
+   ]
+  }
+ ],
+ "gate": "external read 2026-11-29: 何啟大律師 confirmed char-by-char; four boxes each cover exactly their line"
+}

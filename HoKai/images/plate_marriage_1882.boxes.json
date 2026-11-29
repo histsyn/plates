@@ -1,0 +1,33 @@
+{
+ "source": "China Mail, 31 Jan 1882, p.2 (image id 1195826)",
+ "crop": [
+  2378,
+  2402,
+  2840,
+  2714
+ ],
+ "scale": 2,
+ "boxes": [
+  {
+   "label": "On the 13th Decembor, 1881, at the",
+   "ocr_box": 543,
+   "crop_xyxy": [
+    33.9,
+    54.4,
+    454.5,
+    91.7
+   ]
+  },
+  {
+   "label": "HO KAI, M.B., C.M., M.R.C.S. of St. Thomas's",
+   "ocr_box": 566,
+   "crop_xyxy": [
+    14.7,
+    148.1,
+    456.9,
+    184.2
+   ]
+  }
+ ],
+ "gate": "external read 2026-11-29: date reads 13th; both boxes cover exactly their lines; no column bleed"
+}

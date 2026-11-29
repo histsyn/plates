@@ -1,0 +1,88 @@
+{
+ "source": "HK Government Gazette 8 Feb 1896 G.N.34 (image id 1544487) + Chinese page 22 Feb 1896 p.190 (image id 1544611)",
+ "panels": [
+  {
+   "img": 1544487,
+   "crop": [
+    140,
+    2010,
+    1690,
+    2470
+   ],
+   "boxes": [
+    {
+     "label": "1. ... JAMES HALDANE STEWART LOCKHART, Colonial Secretary ...",
+     "ocr_box": 11166,
+     "crop_xyxy": [
+      165,
+      64,
+      1622,
+      108
+     ]
+    },
+    {
+     "label": "3. ... THOMAS HENDERSON WHITEHEAD ...",
+     "ocr_box": 11169,
+     "crop_xyxy": [
+      162,
+      195,
+      1627,
+      244
+     ]
+    },
+    {
+     "label": "4. ... HO KAI, a Member of the Legislative Council ;",
+     "ocr_box": 11170,
+     "crop_xyxy": [
+      162,
+      244,
+      1273,
+      300
+     ]
+    }
+   ]
+  },
+  {
+   "img": 1544611,
+   "crop": [
+    440,
+    270,
+    960,
+    935
+   ],
+   "boxes": [
+    {
+     "label": "一 主席輔政使司駱檄 (chairman; wraps to a sub-column)",
+     "ocr_box": null,
+     "crop_xyxy": [
+      335,
+      20,
+      435,
+      660
+     ]
+    },
+    {
+     "label": "三定例局議員紳士韋歇",
+     "ocr_box": 25535,
+     "crop_xyxy": [
+      196,
+      24,
+      268,
+      444
+     ]
+    },
+    {
+     "label": "四定例局議員紳士何啟",
+     "ocr_box": 25534,
+     "crop_xyxy": [
+      122,
+      24,
+      194,
+      444
+     ]
+    }
+   ]
+  }
+ ],
+ "gate": "external read 2026-11-29: five English lines verbatim; 四定例局議員紳士何啟 and 三...韋歇 confirmed in the Chinese columns"
+}

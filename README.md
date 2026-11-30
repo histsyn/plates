@@ -546,3 +546,23 @@ All seven plates were read back at their final bytes during the §6B pass of
 30 November 2026 (the delivered md5s are recorded in the thread's
 `CentralMarket/images/README.md`); the box data lives in the matching
 `images/<stem>.boxes.json`.
+
+## WongShing — 黃勝 Wong Shing (1823/1825/1827–1902/04): the Morrison schoolboy, printer and second Chinese Unofficial
+
+| file | what it shows | source | credit / licence |
+|---|---|---|---|
+| `images/plate_1886_tungwah_en.jpg` | *Hongkong Government Gazette*, 24 July 1886, printed p. 693 — the Tung Wah Hospital directors' election notification (Translation), first of the twelve newly elected Directors' lines: "WONG PING-PO, (Hon. WONG SHING), of the Kim Shin Tong, owner of property." — the English form carrying the Chinese name 黃平甫 | https://hkintexts.histsyn.com/image-page/1530289 | *Hongkong Government Gazette*, 24 Jul 1886; hkintexts image series, accessed 30 Nov 2026. Public record. |
+| `images/plate_1886_tungwah_zh.jpg` | the same issue's Chinese page, printed p. 701 — the subscriber entry 「黃平甫兼善堂殷戶」 (8 characters), the election narrative head 「復將拾二位之內推舉管理銀兩首總理三位」 (18 characters; the financial form 拾二, read at ×2 zoom), and the first 首總理 name 「黃平甫」 (3 characters) — the Chinese side of the pairing | https://hkintexts.histsyn.com/image-page/1530297 | *Hongkong Government Gazette*, 24 Jul 1886; hkintexts image series, accessed 30 Nov 2026. Public record. |
+| `images/plate_1883_natural_zh.jpg` | *Hongkong Government Gazette*, 22 December 1883, printed p. 975 — the naturalisation warrant's Chinese operative head 「現准黃勝入籍」 (6 characters; the scan's 籍 settled at ×8 against the page's own 艹 and ⺮ exemplars), with 黎芳's parallel warrant beside it | https://hkintexts.histsyn.com/image-page/1519990 | *Hongkong Government Gazette*, 22 Dec 1883; hkintexts image series, accessed 30 Nov 2026. Public record. |
+| `images/plate_co129_p266.jpg` | CO 129/213, p. 266 — Governor Bowen's own holograph on the Chinese-member consultation: "great majority strongly urged the appointment, as their Representative in the Legislative Council, of Mr. Wong Shing, a Chinese gentleman of high character, of good education," (five printed lines) | https://hkintexts.histsyn.com/image-page/3627800 | UK National Archives CO 129/213 (via Gale); hkintexts image series, accessed 30 Nov 2026. Public record. |
+| `images/plate_co129_p268.jpg` | CO 129/213, p. 268 — the same despatch: "Chinese community. Mr. Wong Shing will be formally appointed (subject to the gracious confirmation of Her Majesty), so soon as the expected Order in Council shall arrive." (five printed lines) | https://hkintexts.histsyn.com/image-page/3627802 | UK National Archives CO 129/213 (via Gale); hkintexts image series, accessed 30 Nov 2026. Public record. |
+| `images/plate_1876_board.jpg` | *Hongkong Government Gazette* No. 12, 18 March 1876 — the Government Board of Examiners in the Chinese Language notification (dated 17 March 1876), the member line "WONG SHING, Esquire." between JAMES RUSSELL and ALFRED LISTER | https://hkintexts.histsyn.com/image-page/1456349 | *Hongkong Government Gazette*, 18 Mar 1876; hkintexts image series, accessed 30 Nov 2026. Public record. |
+
+All six plates were eye-read at their final bytes during the §6B pass of
+30 November 2026. The four Gazette plates were re-made after the painter
+learned to promote mode-`1` bilevel scans to RGB (drawing red on mode 1
+silently paints black — the manifest's ink test caught what an eye-read had
+passed) and re-entered the gate; the CO 129 pair was byte-identical across
+both fixes (md5 before/after). The 1883 box was re-seated to the phrase's
+measured ink after the geometry pass; the box data lives in the thread's
+`images/<stem>.boxes.json`.

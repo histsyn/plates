@@ -1,0 +1,19 @@
+{
+  "stem": "sp1896_p203_cost",
+  "image_id": 1609643,
+  "scan": "sp1896_p203_cost.jpg",
+  "plate": "sp1896_p203_cost_hl.jpg",
+  "boxes": [
+    {
+      "phrase": "85. Completion.—The building was completed and opened on the 1st of May last, the total cost being :— Site / Foundation / Superstructure and fittings / Electric Light Installation / Total",
+      "unit": "lines",
+      "chars": 7,
+      "box": [
+        60,
+        578,
+        1680,
+        294
+      ]
+    }
+  ]
+}

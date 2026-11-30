@@ -1,0 +1,30 @@
+{
+  "stem": "ar1939_opening",
+  "image_id": 438465,
+  "scan": "ar1939_opening.jpg",
+  "plate": "ar1939_opening_hl.jpg",
+  "boxes": [
+    {
+      "phrase": "opening of the new Central Market",
+      "unit": "lines",
+      "chars": 1,
+      "box": [
+        353,
+        460,
+        1251,
+        31
+      ]
+    },
+    {
+      "phrase": "revenue from markets",
+      "unit": "lines",
+      "chars": 1,
+      "box": [
+        275,
+        500,
+        1327,
+        31
+      ]
+    }
+  ]
+}

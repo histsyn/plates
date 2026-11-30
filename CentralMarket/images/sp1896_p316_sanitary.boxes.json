@@ -1,0 +1,30 @@
+{
+  "stem": "sp1896_p316_sanitary",
+  "image_id": 1609756,
+  "scan": "sp1896_p316_sanitary.jpg",
+  "plate": "sp1896_p316_sanitary_hl.jpg",
+  "boxes": [
+    {
+      "phrase": "opened on the 1st of May",
+      "unit": "lines",
+      "chars": 1,
+      "box": [
+        30,
+        2185,
+        1661,
+        37
+      ]
+    },
+    {
+      "phrase": "objected strongly to the bye-law",
+      "unit": "lines",
+      "chars": 3,
+      "box": [
+        103,
+        2263,
+        1581,
+        114
+      ]
+    }
+  ]
+}

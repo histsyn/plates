@@ -1,0 +1,74 @@
+{
+  "stem": "sp1896_p202_design",
+  "image_id": 1609642,
+  "scan": "sp1896_p202_design.jpg",
+  "plate": "sp1896_p202_design_hl.jpg",
+  "boxes": [
+    {
+      "phrase": "commenced in May 1890",
+      "unit": "lines",
+      "chars": 1,
+      "box": [
+        26,
+        720,
+        1678,
+        36
+      ]
+    },
+    {
+      "phrase": "central avenue",
+      "unit": "lines",
+      "chars": 1,
+      "box": [
+        33,
+        638,
+        913,
+        33
+      ]
+    },
+    {
+      "phrase": "central avenue",
+      "unit": "lines",
+      "chars": 1,
+      "box": [
+        103,
+        1161,
+        1598,
+        35
+      ]
+    },
+    {
+      "phrase": "central avenue",
+      "unit": "lines",
+      "chars": 1,
+      "box": [
+        109,
+        1239,
+        1433,
+        35
+      ]
+    },
+    {
+      "phrase": "central avenue",
+      "unit": "lines",
+      "chars": 1,
+      "box": [
+        99,
+        2676,
+        1598,
+        35
+      ]
+    },
+    {
+      "phrase": "incandescent lamps",
+      "unit": "lines",
+      "chars": 1,
+      "box": [
+        99,
+        2598,
+        1599,
+        35
+      ]
+    }
+  ]
+}

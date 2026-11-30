@@ -1,0 +1,19 @@
+{
+  "stem": "dc1861_pairing",
+  "image_id": 1002763,
+  "scan": "dc1861_pairing.jpg",
+  "plate": "dc1861_pairing_hl.jpg",
+  "boxes": [
+    {
+      "phrase": "中環街市",
+      "unit": "characters",
+      "chars": 4,
+      "box": [
+        626,
+        597,
+        42,
+        313
+      ]
+    }
+  ]
+}

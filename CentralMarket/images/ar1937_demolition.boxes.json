@@ -1,0 +1,41 @@
+{
+  "stem": "ar1937_demolition",
+  "image_id": 436731,
+  "scan": "ar1937_demolition.jpg",
+  "plate": "ar1937_demolition_hl.jpg",
+  "boxes": [
+    {
+      "phrase": "demolition of the old Central Market",
+      "unit": "lines",
+      "chars": 1,
+      "box": [
+        454,
+        1982,
+        1084,
+        34
+      ]
+    },
+    {
+      "phrase": "temporary stalls in the Western Market",
+      "unit": "lines",
+      "chars": 1,
+      "box": [
+        378,
+        2103,
+        1159,
+        33
+      ]
+    },
+    {
+      "phrase": "commenced in September",
+      "unit": "lines",
+      "chars": 1,
+      "box": [
+        378,
+        2023,
+        1159,
+        33
+      ]
+    }
+  ]
+}

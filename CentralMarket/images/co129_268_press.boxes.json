@@ -1,0 +1,30 @@
+{
+  "stem": "co129_268_press",
+  "image_id": 3747149,
+  "scan": "co129_268_press.jpg",
+  "plate": "co129_268_press_hl.jpg",
+  "boxes": [
+    {
+      "phrase": "The opening of the New Central Market",
+      "unit": "lines",
+      "chars": 1,
+      "box": [
+        1727,
+        1310,
+        702,
+        36
+      ]
+    },
+    {
+      "phrase": "importance from a sanitary view",
+      "unit": "lines",
+      "chars": 1,
+      "box": [
+        1643,
+        803,
+        783,
+        35
+      ]
+    }
+  ]
+}

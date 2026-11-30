@@ -565,4 +565,7 @@ silently paints black — the manifest's ink test caught what an eye-read had
 passed) and re-entered the gate; the CO 129 pair was byte-identical across
 both fixes (md5 before/after). The 1883 box was re-seated to the phrase's
 measured ink after the geometry pass; the box data lives in the thread's
-`images/<stem>.boxes.json`.
+`images/<stem>.boxes.json`. A seventh file, `plate_1886_pair.jpg`, is the
+FB single-image composite: plates 1 and 2 stacked (24 px white gutter), the
+four inherited boxes unchanged; eye-read at its final bytes 30 Nov 2026
+(md5 c9b25a99ed4e6ef8936df0f5262b5ac9), PASS.

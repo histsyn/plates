@@ -1,0 +1,22 @@
+{
+ "boxes": [
+  {
+   "phrase": "This School was opened on March 1st, 1890, for the purpose of providing an ordinary middle class English education for the daughters of European, Indian and Chinese residents in this Colony.",
+   "unit": "lines",
+   "chars": 2,
+   "ocr_box_index": [
+    40851,
+    40852
+   ]
+  },
+  {
+   "phrase": "In the first month 34 pupils were enrolled, and at the end of December there were 45 children in regular attendance, shewing a net increase of 11 during the ten months, March to December inclusive.",
+   "unit": "lines",
+   "chars": 2,
+   "ocr_box_index": [
+    40857,
+    40858
+   ]
+  }
+ ]
+}

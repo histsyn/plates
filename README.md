@@ -569,3 +569,21 @@ measured ink after the geometry pass; the box data lives in the thread's
 FB single-image composite: plates 1 and 2 stacked (24 px white gutter), the
 four inherited boxes unchanged; eye-read at its final bytes 30 Nov 2026
 (md5 c9b25a99ed4e6ef8936df0f5262b5ac9), PASS.
+
+## Belilios1890 — 庇理羅士女子中學 Belilios Public School, 1890–1941
+
+| file | what it shows | source | credit / licence |
+|---|---|---|---|
+| `Belilios1890/images/gaz1891_first_report_hl.jpg` | *Hongkong Government Gazette*, 11 April 1891, G.N. 160 — the Inspector's First Annual Report: "This School was opened on March 1st, 1890 …" and "In the first month 34 pupils were enrolled … 45 children in regular attendance" (two boxes, 2 lines each) | https://hkintexts.histsyn.com/image-page/1538845 | *Hongkong Government Gazette*, 11 Apr 1891; hkintexts image series, accessed 1 Dec 2026. Public record. |
+| `Belilios1890/images/gn1890_wn382_hl.jpg` | *Gazette*, 13 September 1890, G.N. 382 — Miss M. E. Ward appointed Head Mistress of the Government Central School for Girls, vice Miss Mann (header box 1 line; notification box 3 lines) | https://hkintexts.histsyn.com/image-page/1538219 | *Hongkong Government Gazette*, 13 Sep 1890; hkintexts image series, accessed 1 Dec 2026. Public record. |
+| `Belilios1890/images/gaz1894_rename_hl.jpg` | *Gazette*, 1894 — Inspector's report for 1893, §13: "In future reports this School will be referred to as the Belilios Public School." (one box, 4 lines) | https://hkintexts.histsyn.com/image-page/1542428 | *Hongkong Government Gazette*, 1894; hkintexts image series, accessed 1 Dec 2026. Public record. |
+| `Belilios1890/images/gaz1930_pairing_hl.jpg` | *Gazette*, 24 October 1930, G.N. 654 — the bilingual fee pairing: "Belilios Public School … $48" (1 line) with the Chinese table's 「庇理羅士學校」 and 「每年四十八圓」 (6 characters each) | https://hkintexts.histsyn.com/image-page/1472189 | *Hongkong Government Gazette*, 24 Oct 1930; hkintexts image series, accessed 1 Dec 2026. Public record. |
+| `Belilios1890/images/co129_naming_hl.jpg` | CO 129/260, folio 478 — the Governor's inauguration speech: "… under the name of “The Belilios Public School.”" (one box, 6 lines) | https://hkintexts.histsyn.com/image-page/3742111 | UK National Archives CO 129/260 (via Gale); hkintexts image series, accessed 1 Dec 2026. Public record. |
+| `Belilios1890/images/cm1893_cost_hl.jpg` | *China Mail*, 18 December 1893, p. 3 — the cost passage: site "valued at least $15,000 … at a cost of $30,000" (7 lines) and "This building has cost $30,000." (5 lines) | https://hkintexts.histsyn.com/image-page/1209418 | *China Mail*, 18 Dec 1893; hkintexts image series, accessed 1 Dec 2026. Public record (1893 newspaper). |
+
+All six plates were eye-read at their final bytes during the §6B pass of
+2 December 2026. Two were re-made after the first gate run — the China Mail
+passage's box was one line short of its closing word, and the CO 129 box cut
+the naming sentence ""The Belilios Public School."" — and both re-entered the
+gate on the re-made bytes (md5 before/after in the thread's
+`images/README.md`).

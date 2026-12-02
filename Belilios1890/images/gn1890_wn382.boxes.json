@@ -1,0 +1,22 @@
+{
+ "boxes": [
+  {
+   "phrase": "GOVERNMENT NOTIFICATION.—No. 382.",
+   "unit": "lines",
+   "chars": 1,
+   "ocr_box_index": [
+    116569
+   ]
+  },
+  {
+   "phrase": "It is hereby notified that Miss M. E. WARD, having been appointed by the Right Honourable the Secretary of State for the Colonies to be Head Mistress of the Government Central School for Girls, vice Miss Mann, resigned, has arrived in the Colony and assumed her duties from 1st instant.",
+   "unit": "lines",
+   "chars": 3,
+   "ocr_box_index": [
+    116570,
+    116571,
+    116572
+   ]
+  }
+ ]
+}

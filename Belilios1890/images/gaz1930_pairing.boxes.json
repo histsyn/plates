@@ -1,0 +1,27 @@
+{
+ "boxes": [
+  {
+   "phrase": "Belilios Public School … $48",
+   "unit": "lines",
+   "chars": 1,
+   "ocr_box_index": [
+    50125,
+    50126
+   ]
+  },
+  {
+   "phrase": "庇理羅士學校",
+   "unit": "characters",
+   "chars": 6,
+   "column_pitch": 41.0,
+   "ocr_box_index": 50141
+  },
+  {
+   "phrase": "每年四十八圓",
+   "unit": "characters",
+   "chars": 6,
+   "column_pitch": 40.7,
+   "ocr_box_index": 50157
+  }
+ ]
+}

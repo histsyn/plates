@@ -1,0 +1,25 @@
+{
+  "plate": "tsw1882_prizes_hl.jpg",
+  "source": "img_3811028",
+  "crop": [
+    328,
+    4036,
+    467,
+    4787
+  ],
+  "boxes": [
+    {
+      "phrase": "聖若瑟書院",
+      "unit": "characters",
+      "chars": 5,
+      "bbox": [
+        34,
+        260,
+        105,
+        491
+      ]
+    }
+  ],
+  "painted_at": "2026-12-03",
+  "verifier": "model"
+}

@@ -1,0 +1,25 @@
+{
+  "plate": "dir1882_entry_hl.jpg",
+  "source": "img_902217",
+  "crop": [
+    50,
+    675,
+    620,
+    970
+  ],
+  "boxes": [
+    {
+      "phrase": "ST. JOSEPH'S ENGLISH COLLEGE. 聖若瑟英文書院 Sing Yeuk-sut Ying-mun Shu-yum. Glenealy, Caine Road. Director—Rev. Brother Cyprian. Teachers—Bros. Bernard, Anthony, Edmund, Adolphus, John, Julian, Benedict. 210 Foreign, and 40 Chinese pupils.",
+      "unit": "lines",
+      "chars": 8,
+      "bbox": [
+        39,
+        54,
+        549,
+        283
+      ]
+    }
+  ],
+  "painted_at": "2026-12-03",
+  "verifier": "model"
+}

@@ -1,0 +1,31 @@
+{
+  "plate": "gaz1877_rename_hl.jpg",
+  "source": "img_1456934",
+  "crop": null,
+  "boxes": [
+    {
+      "phrase": "at Sai Ying-pún, and the Victoria Girls' School were added to the list during the last year. St. Saviour's Day School was withdrawn. This makes the present number of those schools eleven, and there are fresh applications for the current year.",
+      "unit": "lines",
+      "chars": 3,
+      "bbox": [
+        231,
+        924,
+        1664,
+        1025
+      ]
+    },
+    {
+      "phrase": "the conductors of St. Saviour's Day School, now St. Joseph's English School, and induce them to reconsider their decision of declining to receive aid on the present conditions.",
+      "unit": "lines",
+      "chars": 2,
+      "bbox": [
+        228,
+        1247,
+        1661,
+        1312
+      ]
+    }
+  ],
+  "painted_at": "2026-12-03",
+  "verifier": "model"
+}

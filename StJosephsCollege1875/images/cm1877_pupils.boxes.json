@@ -1,0 +1,25 @@
+{
+  "plate": "cm1877_pupils_hl.jpg",
+  "source": "img_1188475",
+  "crop": [
+    2243,
+    1137,
+    2742,
+    1926
+  ],
+  "boxes": [
+    {
+      "phrase": "At the end of last year, the number of pupils frequenting the school was 165, and Bishop Raimondi adds that at the time of writing (April 1877), there were not far short of 200 pupils with five masters.",
+      "unit": "lines",
+      "chars": 6,
+      "bbox": [
+        4,
+        307,
+        495,
+        483
+      ]
+    }
+  ],
+  "painted_at": "2026-12-03",
+  "verifier": "model"
+}

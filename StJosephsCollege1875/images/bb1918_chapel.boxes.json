@@ -1,0 +1,20 @@
+{
+  "plate": "bb1918_chapel_hl.jpg",
+  "source": "img_2200544",
+  "crop": null,
+  "boxes": [
+    {
+      "phrase": "St. Joseph's College, Kennedy Road … Under the Charge of the Brothers of the Christian Schools",
+      "unit": "lines",
+      "chars": 2,
+      "bbox": [
+        67,
+        839,
+        1170,
+        881
+      ]
+    }
+  ],
+  "painted_at": "2026-12-03",
+  "verifier": "model"
+}

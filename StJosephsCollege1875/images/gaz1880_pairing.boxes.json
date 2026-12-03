@@ -1,0 +1,31 @@
+{
+  "plate": "gaz1880_pairing_hl.jpg",
+  "source": "img_1491403",
+  "crop": null,
+  "boxes": [
+    {
+      "phrase": "The number of schools under Government supervision advanced in 1879 from 47 to 50, one of the three new schools (St. Joseph's College) bringing as many as 255 boys under Government inspection.",
+      "unit": "lines",
+      "chars": 5,
+      "bbox": [
+        212,
+        1571,
+        931,
+        1748
+      ]
+    },
+    {
+      "phrase": "聖約瑟書院有學童二百五十五名",
+      "unit": "characters",
+      "chars": 14,
+      "bbox": [
+        1301,
+        1027,
+        1368,
+        1588
+      ]
+    }
+  ],
+  "painted_at": "2026-12-03",
+  "verifier": "model"
+}

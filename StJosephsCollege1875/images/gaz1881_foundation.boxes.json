@@ -1,0 +1,20 @@
+{
+  "plate": "gaz1881_foundation_hl.jpg",
+  "source": "img_1505633",
+  "crop": null,
+  "boxes": [
+    {
+      "phrase": "St. Joseph's College, Hongkong. Foundation stone laid by Sir J. POPE HENNESSY, K.C.M.G., Governor, 3rd November, 1881.",
+      "unit": "lines",
+      "chars": 2,
+      "bbox": [
+        172,
+        1058,
+        1634,
+        1135
+      ]
+    }
+  ],
+  "painted_at": "2026-12-03",
+  "verifier": "model"
+}

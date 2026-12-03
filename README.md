@@ -587,3 +587,17 @@ passage's box was one line short of its closing word, and the CO 129 box cut
 the naming sentence ""The Belilios Public School."" — and both re-entered the
 gate on the re-made bytes (md5 before/after in the thread's
 `images/README.md`).
+
+## PaulChater — 遮打 Catchick Paul Chater (1846–1926): the making of Hong Kong's "grand old man"
+
+| file | what it shows | source | credit / licence |
+|---|---|---|---|
+| `PaulChater/images/plate_gaz1880_irish_zh.jpg` | *Hongkong Government Gazette*, April 1880, No. 83, printed p. 311 — the Chinese list of the Irish-famine relief committee: the heading 「香港勸捐賑濟埃蘭國荒災値事芳名列左」 (one box, 17 characters) and 「遮打」 in the committee's second row between 彼呢舟師 and 郝信 (one box, 2 characters) | https://hkintexts.histsyn.com/image-page/1491357 | *Hong Kong Government Gazette*, Apr. 1880; hkintexts image series, accessed 1 Dec 2026. Public record. |
+| `PaulChater/images/plate_dir1885_chater_pair.jpg` | *Directory and Chronicle* 1885, printed p. 274, "HONGKONG—PROFESSIONS AND TRADES" — the bilingual headword pair: 「察打」 (2 characters), the romanization "Chat-ta." (8 characters), and the entry line "Chater, C. P., bill and bullion broker," complete through the final comma (1 line) | https://hkintexts.histsyn.com/image-page/904287 | *Directory and Chronicle*, 1885; hkintexts image series, accessed 1 Dec 2026. Public record. |
+| `PaulChater/images/plate_gaz1884_chater_bill.jpg` | *Hongkong Government Gazette*, 17 May 1884, printed p. 415 — the first-reading notice of Chater's piers bill (one frame, 2 lines, "…introduced by the Honourable WILLIAM KESWICK … held on the 15th instant."), the promoter's line "Catchick Paul Chater." (1 line) and the seven-line long title from "An Ordinance enacted…" to "powers and privileges." (7 lines) | https://hkintexts.histsyn.com/image-page/1521933 | *Hong Kong Government Gazette*, 17 May 1884; hkintexts image series, accessed 1 Dec 2026. Public record. |
+
+All three plates were eye-read at their final bytes during the §6B pass of
+2 December 2026 (8/8 frames PASS after the re-seat round — every box
+re-cut from the saved files); the box data lives in the thread's
+`images/<stem>.boxes.json` and the gate record in the thread's
+`images/README.md`.

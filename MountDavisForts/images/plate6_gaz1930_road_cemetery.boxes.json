@@ -1,0 +1,34 @@
+{
+  "stem": "plate6_gaz1930_road_cemetery",
+  "source": "gaz1930_p468.jpg",
+  "scale": 1.0,
+  "image_size": [
+    280,
+    750
+  ],
+  "note": "Government Gazette, 29 August 1930, No. 539 / 憲示第539號, printed p. 445 (image 1472077): two neighbouring columns of the Chinese text — 「摩星嶺道與地段第八百九十九號」 and 「督憲札開現將摩星嶺墳場內間於」 — the road's Chinese form's first corpus witness, paired on the same page with 'Mount Davis Road' and 'Mount Davis Cemetery'.",
+  "boxes": [
+    {
+      "phrase": "摩星嶺道",
+      "unit": "characters",
+      "chars": 3,
+      "box": [
+        39,
+        64,
+        134,
+        210
+      ]
+    },
+    {
+      "phrase": "摩星嶺墳場",
+      "unit": "characters",
+      "chars": 5,
+      "box": [
+        139,
+        331,
+        228,
+        565
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "stem": "plate4_gaz1888_kennedytown",
+  "source": "gaz1888_p216.jpg",
+  "scale": 1.0,
+  "image_size": [
+    340,
+    1300
+  ],
+  "note": "Government Gazette, 25 February 1888, p. 215 (image 1535399): Notification No. 82's Chinese text — 「一在近堅利德城摩星嶺北邊將新路之工程修築完善」 — where the English prints 'for completing a new road on the North side of Mount Davis at Kennedy Town'. One notice pairs 摩星嶺 with Mount Davis and 堅利德城 with Kennedy Town.",
+  "boxes": [
+    {
+      "phrase": "堅利德城摩星嶺",
+      "unit": "characters",
+      "chars": 7,
+      "box": [
+        113,
+        575,
+        206,
+        868
+      ]
+    }
+  ]
+}

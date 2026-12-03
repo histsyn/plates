@@ -1,0 +1,34 @@
+{
+  "stem": "plate7_gaz1884en_burial",
+  "source": "gaz1884_en_p621.jpg",
+  "scale": 0.8641975308641975,
+  "image_size": [
+    1400,
+    190
+  ],
+  "note": "Government Gazette, 9 August 1884, Notification No. 278 (image 1522151): 'the burial of the dead in the district of Mount Davis will be restricted … No fresh graves may be opened … in any portion of Mount Davis North of the boundary lines' — the burial-ground restriction that follows the town's westward extension to Belcher's Bay.",
+  "boxes": [
+    {
+      "phrase": "Mount Davis",
+      "unit": "lines",
+      "chars": 1,
+      "box": [
+        754,
+        48,
+        926,
+        79
+      ]
+    },
+    {
+      "phrase": "Mount Davis",
+      "unit": "lines",
+      "chars": 1,
+      "box": [
+        851,
+        110,
+        1029,
+        143
+      ]
+    }
+  ]
+}

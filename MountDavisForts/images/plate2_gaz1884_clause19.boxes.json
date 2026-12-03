@@ -1,0 +1,23 @@
+{
+  "stem": "plate2_gaz1884_clause19",
+  "source": "gaz1884_p831.jpg",
+  "scale": 1.0,
+  "image_size": [
+    320,
+    750
+  ],
+  "note": "Government Gazette, 1 November 1884, printed p. 362 (image 1522361): the Chinese text of the dust-boat contract rules, clause 十九 「…不准停近海旁須直駛至摩星嶺」 — the Chinese twin of English clause 19 'they will proceed direct to Mount Davis' (No. 386).",
+  "boxes": [
+    {
+      "phrase": "須直駛至摩星嶺",
+      "unit": "characters",
+      "chars": 7,
+      "box": [
+        120,
+        258,
+        202,
+        562
+      ]
+    }
+  ]
+}

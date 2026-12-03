@@ -1,0 +1,23 @@
+{
+  "stem": "plate5_gaz1911_battery",
+  "source": "gaz1911_p328.jpg",
+  "scale": 1.0,
+  "image_size": [
+    330,
+    650
+  ],
+  "note": "Government Gazette, 19 May 1911, PWD Notice S.123, printed p. 333 (image 1478266): the land sale's Chinese text — 「坐落域多利道之南附近摩星嶺炮台」 — where the English prints 'South of Victoria Road near Mount Davis Battery'. The battery's Chinese name, paired by the notice itself.",
+  "boxes": [
+    {
+      "phrase": "摩星嶺炮台",
+      "unit": "characters",
+      "chars": 5,
+      "box": [
+        117,
+        82,
+        207,
+        302
+      ]
+    }
+  ]
+}

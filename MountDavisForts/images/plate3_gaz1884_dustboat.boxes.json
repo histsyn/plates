@@ -1,0 +1,23 @@
+{
+  "stem": "plate3_gaz1884_dustboat",
+  "source": "gaz1884_p832.jpg",
+  "scale": 1.0,
+  "image_size": [
+    320,
+    1320
+  ],
+  "note": "The next page of the same 1 November 1884 Gazette — printed p. 863 of the Chinese sequence, the masthead repeating '1st NOVEMBER, 1884' (image 1522362): clause 廿三 of the Chinese contract rules — 「承充人務宜盡力將摩星嶺貯…之撥捶盡行燒清」 — the burning duty at the 摩星嶺 depot, continuing the notice whose clause 十九 is plate 2.",
+  "boxes": [
+    {
+      "phrase": "摩星嶺",
+      "unit": "characters",
+      "chars": 3,
+      "box": [
+        114,
+        533,
+        205,
+        684
+      ]
+    }
+  ]
+}

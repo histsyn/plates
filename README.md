@@ -601,3 +601,18 @@ All three plates were eye-read at their final bytes during the §6B pass of
 re-cut from the saved files); the box data lives in the thread's
 `images/<stem>.boxes.json` and the gate record in the thread's
 `images/README.md`.
+
+## NgChoy — 伍廷芳 Ng Choy (1842–1922): one man, four forms
+
+| File | Content | Source link | Credit |
+|---|---|---|---|
+| `NgChoy/images/plate_dc1879_professions.jpg` | *Directory and Chronicle* 1879, printed p. 216, "HONGKONG—PROFESSIONS AND TRADES" — one rule-bounded entry carrying three name-forms of one man: 「伍秩庸　狀師」 (6 characters), "Ng Tit-yung, Tai-chong-sz." (1 line), "Ng Choy, barrister-at-law, 16, Bank Buildings" (1 line) | https://hkintexts.histsyn.com/image-page/901248 | *Directory and Chronicle*, 1879; hkintexts image series, accessed 4 Dec 2026. Public record. |
+| `NgChoy/images/plate_gaz1879_grant_deputation.jpg` | *Hongkong Government Gazette*, 14 May 1879, printed p. 247 — the Chinese community's deputation to General Grant: the English list line ("…Messrs. NG / CHOY, LEUNG ON, FUNG TANG, HOP KI, HO…", 2 lines boxed) and the Chinese address's date and name columns 「於本月念二日有本港華」 「民公舉紳商伍敘梁安馮」 (2 columns, 10 + 10 characters) | https://hkintexts.histsyn.com/image-page/1477338 | *Hong Kong Government Gazette*, 14 May 1879; hkintexts image series, accessed 4 Dec 2026. Public record. |
+| `NgChoy/images/plate_gaz1880_luncheon_pair.jpg` | *Gazette Extraordinary* No. 19, 10 May 1880 — the Prince Henry of Prussia state luncheon list: the English line "Hon. Ng Choy, Member of the Legislative Council" (2 lines boxed) and the Chinese column 「定例局員…伍君敘…」 (1 column boxed, 20 characters) | https://hkintexts.histsyn.com/image-page/3614125 | *Hong Kong Government Gazette*, Extraordinary No. 19, 10 May 1880; hkintexts image series, accessed 4 Dec 2026. Public record. |
+| `NgChoy/images/plate_cm1922_obit.jpg` | *China Mail*, 23 June 1922 — the obituary page: the headline "DR. WU TING FANG DEAD." and the line "at the Tung Shan Hospital where he [died at 1.15 this morning]" | https://hkintexts.histsyn.com/image-page/2290733 | *China Mail*, 23 June 1922; hkintexts image series, accessed 4 Dec 2026. Public record. |
+
+All four plates were eye-read at their final bytes during the §6B pass of
+4 December 2026 (every box phrase-level on the page's own ocrBoxes; the
+hospital name sealed by the native eye at 2×); the box data lives in the
+thread's `images/*.boxes.json` and the gate record in the thread's
+`research_ng_choy.md` §7.

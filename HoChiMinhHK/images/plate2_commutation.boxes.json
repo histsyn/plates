@@ -1,0 +1,17 @@
+{
+  "source": "img_4195501.jpg",
+  "delivered": "plate2_commutation.jpg",
+  "boxes": [
+    {
+      "phrase": "condemned to death in Indo-China, but that his penalty was subsequently modified to that of a long term of imprisonment",
+      "unit": "lines",
+      "chars": 4,
+      "xy_source_pixels": [
+        378,
+        285,
+        1225,
+        645
+      ]
+    }
+  ]
+}

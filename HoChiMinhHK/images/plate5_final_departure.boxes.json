@@ -1,0 +1,17 @@
+{
+  "source": "img_4197990.jpg",
+  "delivered": "plate5_final_departure.jpg",
+  "boxes": [
+    {
+      "phrase": "a non-Government launch … the \"Anhui's\" berth … receive him on board as a belated passenger",
+      "unit": "lines",
+      "chars": 10,
+      "xy_source_pixels": [
+        315,
+        265,
+        1348,
+        832
+      ]
+    }
+  ]
+}

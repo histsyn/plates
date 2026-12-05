@@ -1,0 +1,61 @@
+{
+  "source": "img_4198065.jpg",
+  "delivered": "plate3_settlement_terms.jpg",
+  "boxes": [
+    {
+      "phrase": "By consent the Appellant withdraws his appeal on the undertaking of the Government of Hong Kong.",
+      "unit": "lines",
+      "chars": 2,
+      "xy_source_pixels": [
+        338,
+        516,
+        1612,
+        655
+      ]
+    },
+    {
+      "phrase": "To remove the \"ship\" indorsements from the Deportation Order.",
+      "unit": "lines",
+      "chars": 2,
+      "xy_source_pixels": [
+        338,
+        666,
+        1649,
+        752
+      ]
+    },
+    {
+      "phrase": "That in no case will the Appellant be sent to French or French Protected Territory or put on a French ship.",
+      "unit": "lines",
+      "chars": 2,
+      "xy_source_pixels": [
+        338,
+        763,
+        1606,
+        865
+      ]
+    },
+    {
+      "phrase": "To use its best endeavours to secure that he should reach a place to which he desires to go.",
+      "unit": "lines",
+      "chars": 2,
+      "xy_source_pixels": [
+        338,
+        872,
+        1585,
+        962
+      ]
+    },
+    {
+      "phrase": "To subscribe £250 towards the Appellant's costs.",
+      "unit": "lines",
+      "chars": 1,
+      "xy_source_pixels": [
+        338,
+        972,
+        1520,
+        1026
+      ]
+    }
+  ]
+}

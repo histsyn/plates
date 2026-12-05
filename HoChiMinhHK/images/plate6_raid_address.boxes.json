@@ -1,17 +1,24 @@
 {
   "source": "img_2573850.jpg",
   "delivered": "plate6_raid_address.jpg",
+  "crop": [
+    1950,
+    4060,
+    2470,
+    4310
+  ],
   "boxes": [
     {
       "phrase": "On June 6, the Police proceeded to 186, Tam Tung. Road, searched the premises, and found a considerable amount of matter in various languages",
       "unit": "lines",
       "chars": 5,
       "xy_source_pixels": [
-        35,
-        44,
-        462,
-        186
-      ]
+        1985,
+        4104,
+        2412,
+        4246
+      ],
+      "xy_in_delivered": null
     }
   ]
 }

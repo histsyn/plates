@@ -1,0 +1,24 @@
+{
+  "source": "img_2573678.jpg",
+  "delivered": "plate7_algiers_order.jpg",
+  "crop": [
+    1583,
+    1638,
+    2118,
+    1772
+  ],
+  "boxes": [
+    {
+      "phrase": "made, applicant being required to leave the Colony on the s.s. Algiers on August 18",
+      "unit": "lines",
+      "chars": 4,
+      "xy_source_pixels": [
+        1601,
+        1664,
+        2069,
+        1752
+      ],
+      "xy_in_delivered": null
+    }
+  ]
+}

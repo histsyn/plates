@@ -1,12 +1,19 @@
 {
   "source": "img_4198065.jpg",
   "delivered": "plate3_settlement_terms.jpg",
+  "crop": null,
   "boxes": [
     {
       "phrase": "By consent the Appellant withdraws his appeal on the undertaking of the Government of Hong Kong.",
       "unit": "lines",
       "chars": 2,
       "xy_source_pixels": [
+        338,
+        516,
+        1612,
+        655
+      ],
+      "xy_in_delivered": [
         338,
         516,
         1612,
@@ -22,6 +29,12 @@
         666,
         1649,
         752
+      ],
+      "xy_in_delivered": [
+        338,
+        666,
+        1649,
+        752
       ]
     },
     {
@@ -29,6 +42,12 @@
       "unit": "lines",
       "chars": 2,
       "xy_source_pixels": [
+        338,
+        763,
+        1606,
+        865
+      ],
+      "xy_in_delivered": [
         338,
         763,
         1606,
@@ -44,6 +63,12 @@
         872,
         1585,
         962
+      ],
+      "xy_in_delivered": [
+        338,
+        872,
+        1585,
+        962
       ]
     },
     {
@@ -51,6 +76,12 @@
       "unit": "lines",
       "chars": 1,
       "xy_source_pixels": [
+        338,
+        972,
+        1520,
+        1026
+      ],
+      "xy_in_delivered": [
         338,
         972,
         1520,

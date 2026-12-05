@@ -1,12 +1,19 @@
 {
   "source": "gunn_article/page4-002.png",
   "delivered": "plate1_alias_portrait.png",
+  "crop": null,
   "boxes": [
     {
       "phrase": "宋文初",
       "unit": "characters",
       "chars": 3,
       "xy_source_pixels": [
+        232,
+        496,
+        326,
+        668
+      ],
+      "xy_in_delivered": [
         232,
         496,
         326,

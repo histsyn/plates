@@ -1,12 +1,19 @@
 {
   "source": "img_4198061.jpg",
   "delivered": "plate4_no_decision.jpg",
+  "crop": null,
   "boxes": [
     {
       "phrase": "no decision has been given by the Judicial Committee upon that Section or as to the validity of what was done in this case. The Appeal against the Order of the Court of Hong Kong has been withdrawn and that Order stands.",
       "unit": "lines",
       "chars": 5,
       "xy_source_pixels": [
+        439,
+        1406,
+        1612,
+        1744
+      ],
+      "xy_in_delivered": [
         439,
         1406,
         1612,

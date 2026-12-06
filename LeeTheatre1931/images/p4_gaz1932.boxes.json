@@ -14,12 +14,12 @@
   {
    "phrase": "Lee Theatre .Percival Street, Wanchai.",
    "unit": "lines",
-   "chars": 2,
+   "chars": 1,
    "box_px": [
     16,
     16,
-    943,
-    114
+    927,
+    63
    ]
   }
  ],

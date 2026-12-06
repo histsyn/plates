@@ -1,0 +1,27 @@
+{
+ "stem": "p1_19261119_address",
+ "source_image_id": "214360",
+ "source_file": "ksyp_19261119_leetai.jpg",
+ "ocr_canvas": [
+  3488,
+  4751
+ ],
+ "image_size": [
+  3506,
+  4783
+ ],
+ "boxes": [
+  {
+   "phrase": "波斯街利舞台對面門牌八十三號",
+   "unit": "characters/line",
+   "count": 14,
+   "box_px": [
+    16,
+    16,
+    81,
+    537
+   ]
+  }
+ ],
+ "gate": "PENDING (shipping session §6B)"
+}

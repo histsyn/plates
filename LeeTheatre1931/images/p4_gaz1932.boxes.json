@@ -1,0 +1,27 @@
+{
+ "stem": "p4_gaz1932",
+ "source_image_id": "1480376",
+ "source_file": "gaz1932_ppe.jpg",
+ "ocr_canvas": [
+  1634,
+  2389
+ ],
+ "image_size": [
+  1800,
+  2833
+ ],
+ "boxes": [
+  {
+   "phrase": "Lee Theatre",
+   "unit": "characters/line",
+   "count": 11,
+   "box_px": [
+    16,
+    16,
+    244,
+    71
+   ]
+  }
+ ],
+ "gate": "PENDING (shipping session §6B)"
+}

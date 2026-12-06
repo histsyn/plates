@@ -1,0 +1,27 @@
+{
+ "stem": "p3c_ar1927",
+ "source_image_id": "429014",
+ "source_file": "ar1927_completed.jpg",
+ "ocr_canvas": [
+  1540,
+  2483
+ ],
+ "image_size": [
+  1800,
+  2780
+ ],
+ "boxes": [
+  {
+   "phrase": "Theatre—“Lee Theatre”—on I.L. 1452, Percival Street and Sharp Street, East.",
+   "unit": "characters/line",
+   "count": 75,
+   "box_px": [
+    16,
+    16,
+    1260,
+    66
+   ]
+  }
+ ],
+ "gate": "PENDING (shipping session §6B)"
+}

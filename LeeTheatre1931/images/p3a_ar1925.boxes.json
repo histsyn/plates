@@ -3,8 +3,8 @@
  "source_image_id": "427544",
  "source_file": "ar1925_chinese_theatre.jpg",
  "ocr_canvas": [
-  1501,
-  2556
+  1800,
+  2769
  ],
  "image_size": [
   1800,
@@ -13,13 +13,13 @@
  "boxes": [
   {
    "phrase": "A Chinese Theatre on I.L. 1452， Percival Street.",
-   "unit": "characters/line",
-   "count": 48,
+   "unit": "lines",
+   "chars": 1,
    "box_px": [
     16,
     16,
-    1080,
-    61
+    903,
+    57
    ]
   }
  ],

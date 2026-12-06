@@ -3,8 +3,8 @@
  "source_image_id": "214360",
  "source_file": "ksyp_19261119_leetai.jpg",
  "ocr_canvas": [
-  3488,
-  4751
+  3506,
+  4783
  ],
  "image_size": [
   3506,
@@ -13,13 +13,13 @@
  "boxes": [
   {
    "phrase": "波斯街利舞台對面門牌八十三號",
-   "unit": "characters/line",
-   "count": 14,
+   "unit": "characters",
+   "chars": 14,
    "box_px": [
     16,
     16,
     81,
-    537
+    534
    ]
   }
  ],

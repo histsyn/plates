@@ -3,8 +3,8 @@
  "source_image_id": "428326",
  "source_file": "ar1926_nearing.jpg",
  "ocr_canvas": [
-  1547,
-  2556
+  1800,
+  2800
  ],
  "image_size": [
   1800,
@@ -12,14 +12,14 @@
  ],
  "boxes": [
   {
-   "phrase": "A large modern Theatre on I.L. 1452， Percival Street,",
-   "unit": "characters/line",
-   "count": 53,
+   "phrase": "A large modern Theatre on I.L. 1452， Percival Street, was nearing completion.",
+   "unit": "lines",
+   "chars": 2,
    "box_px": [
     16,
     16,
-    1226,
-    62
+    1057,
+    103
    ]
   }
  ],

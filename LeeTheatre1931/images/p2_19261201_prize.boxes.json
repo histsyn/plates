@@ -3,8 +3,8 @@
  "source_image_id": "214464",
  "source_file": "ksyp_19261201_rotate.jpg",
  "ocr_canvas": [
-  3373,
-  4430
+  3482,
+  4816
  ],
  "image_size": [
   3482,
@@ -13,13 +13,13 @@
  "boxes": [
   {
    "phrase": "送利園酒家酒席禮分四十元另超等座位",
-   "unit": "characters/line",
-   "count": 17,
+   "unit": "characters",
+   "chars": 17,
    "box_px": [
     16,
     16,
-    85,
-    696
+    82,
+    642
    ]
   }
  ],

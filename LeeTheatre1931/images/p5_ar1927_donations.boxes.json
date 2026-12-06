@@ -3,8 +3,8 @@
  "source_image_id": "428589",
  "source_file": "ar1927_donations.jpg",
  "ocr_canvas": [
-  2544,
-  1648
+  2800,
+  1800
  ],
  "image_size": [
   2800,
@@ -13,13 +13,13 @@
  "boxes": [
   {
    "phrase": "Lee Theatre, .....",
-   "unit": "characters/line",
-   "count": 18,
+   "unit": "lines",
+   "chars": 1,
    "box_px": [
     16,
     16,
-    559,
-    59
+    509,
+    55
    ]
   }
  ],

@@ -641,3 +641,15 @@ the gate record and the painter's box data live in the thread's `images/README.m
 | `ShousonChow/images/plate_gn573.png` | the Gazette notice of 22 Oct. 1926 in full (G.N. 573: the King's approval of the Executive Council appointment, five years from 9 July 1926) — 1 box, 3 lines | https://hkintexts.histsyn.com/image-page/1457849 | *Hong Kong Government Gazette*, 22 Oct. 1926; hkintexts image series, accessed 5 Dec. 2026. Public record. |
 | `ShousonChow/images/plate_ksyp1931_hill.png` | the police-court item of 4 July 1931 (column crop): the body column with 周壽臣山 boxed — 1 box, 4 characters (cells 13–16) | https://hkintexts.histsyn.com/image-page/443315 | *Kung Sheung Yat Po* (工商日報), 4 July 1931, p. 11; hkintexts image series, accessed 5 Dec. 2026. Public record. |
 | `ShousonChow/images/plate_ksyp1959_obit.png` | the obituary headline columns of 24 Jan. 1959 (column crop, vertical right-to-left) with 享壽九十九歲 boxed — 1 box, 6 characters | https://hkintexts.histsyn.com/image-page/515639 | *Kung Sheung Yat Po* (工商日報), 24 Jan. 1959, p. 5; hkintexts image series, accessed 5 Dec. 2026. Public record. |
+
+## KowloonWharf1886 — 九龍倉：九龍岸邊的碼頭與貨倉 / the Kowloon Wharf & Godown Co., 1886–1941 (added 2026-12-06)
+
+| File | What it shows | Source | Credit |
+|---|---|---|---|
+| `KowloonWharf1886/images/cm_1885-10-03_wharf_col.jpg` | *China Mail*, 3 Oct. 1885, p. 3, the article column — the display title "THE NEW WHARF AT WEST POINT." boxed (1 box, 1 line): Jardine's new wharf on Marine Lots 95–98, "close to the Sailor's Home" | https://hkintexts.histsyn.com/image-page/1199099 | *China Mail* (德臣西報), 3 Oct. 1885; hkintexts image series, accessed 6 Dec. 2026. Public record. |
+| `KowloonWharf1886/images/cm_1886-11-18_prosp_col.jpg` | *China Mail*, 18 Nov. 1886, p. 2 — the abridged prospectus column: "ORDINANCES OF HONGKONG." boxed (1 box, 1 line) and "consists of portions of Marine Lots Nos. 95, 96, 97 and 98" boxed (1 box, 2 lines); the full company name, capital $1,700,000, nine directors, both shores' properties itemised | https://hkintexts.histsyn.com/image-page/1200372 | *China Mail* (德臣西報), 18 Nov. 1886; hkintexts image series, accessed 6 Dec. 2026. Public record. |
+| `KowloonWharf1886/images/cm_1886-02-17_ad_col.jpg` | *China Mail*, 17 Feb. 1886, p. 2 — the compound-name advertisement column with the name line "WHARF, GODOWN AND CARGO-" boxed (1 box, 1 line, amber frame): the company's launch *Hongkong*, free of charge, hourly from Pedder's Wharf | https://hkintexts.histsyn.com/image-page/1199484 | *China Mail* (德臣西報), 17 Feb. 1886; hkintexts image series, accessed 6 Dec. 2026. Public record. |
+
+All three plates were eye-read at their final delivered bytes during the §6B pass of
+6 December 2026 (every box phrase-level with the painter's `.boxes.json` record; the
+gate record and manifest live in the thread's `Posted/KowloonWharf1886/images/README.md`).

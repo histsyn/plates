@@ -1,0 +1,16 @@
+{
+ "file": "plate_ksyp1931_hill.png",
+ "boxes": [
+  {
+   "phrase": "周壽臣山",
+   "unit": "characters",
+   "chars": 4,
+   "bbox": [
+    26,
+    467,
+    49,
+    159
+   ]
+  }
+ ]
+}

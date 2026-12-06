@@ -1,0 +1,16 @@
+{
+ "file": "plate_ksyp1959_obit.png",
+ "boxes": [
+  {
+   "phrase": "享壽九十九歲",
+   "unit": "characters",
+   "chars": 6,
+   "bbox": [
+    56,
+    8,
+    103,
+    412
+   ]
+  }
+ ]
+}

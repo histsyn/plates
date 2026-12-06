@@ -1,0 +1,16 @@
+{
+ "file": "plate_gn505.png",
+ "boxes": [
+  {
+   "phrase": "His Excellency the Governor has been pleased to appoint, provisionally and subject to His Majesty’s pleasure, Mr. Chow Shou-son to be an Unofficial Member of the Legislative Council vice the Honourable Mr. Ho Fook, retired, with effect from this date.",
+   "unit": "lines",
+   "chars": 4,
+   "bbox": [
+    98,
+    631,
+    1595,
+    158
+   ]
+  }
+ ]
+}

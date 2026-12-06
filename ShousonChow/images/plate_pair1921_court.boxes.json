@@ -1,0 +1,16 @@
+{
+ "file": "plate_pair1921_court.png",
+ "boxes": [
+  {
+   "phrase": "c. Chow Shou-son (臣壽周)",
+   "unit": "characters",
+   "chars": 23,
+   "bbox": [
+    254,
+    690,
+    580,
+    90
+   ]
+  }
+ ]
+}

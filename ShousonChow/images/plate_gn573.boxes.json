@@ -1,0 +1,16 @@
+{
+ "file": "plate_gn573.png",
+ "boxes": [
+  {
+   "phrase": "His Majesty the King has been pleased to approve the appointment of the Honourable Sir Shouson Chow to be an Unofficial Member of the Executive Council for a period of five years, with effect from 9th July, 1926.",
+   "unit": "lines",
+   "chars": 3,
+   "bbox": [
+    192,
+    807,
+    1398,
+    110
+   ]
+  }
+ ]
+}

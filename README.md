@@ -631,3 +631,13 @@ All five plates were eye-read at their final delivered bytes during the §6B pas
 5 December 2026 (verification montages cut from the delivered files; every box phrase-level —
 the gate record and the painter's box data live in the thread's `images/README.md` and
 `images/*.boxes.json`).
+
+## ShousonChow — 周壽臣 Shouson Chow (1861–1959): the C.E.M. boy who came home
+
+| File | What it shows | Source | Credit |
+|---|---|---|---|
+| `ShousonChow/images/plate_pair1921_court.png` | the 1921 University Court list line carrying both name-forms of one man: "c. Chow Shou-son (臣壽周)" — the Chinese read right to left inside the English line (1 box, 23 characters) | https://hkintexts.histsyn.com/image-page/1510257 | *Hong Kong Government Gazette*, 7 Jan. 1921; hkintexts image series, accessed 5 Dec. 2026. Public record. |
+| `ShousonChow/images/plate_gn505.png` | the Gazette notice of 2 Dec. 1921 in full (G.N. 505: the Legislative Council appointment, vice Ho Fook) — 1 box, 4 lines | https://hkintexts.histsyn.com/image-page/1510742 | *Hong Kong Government Gazette*, 2 Dec. 1921; hkintexts image series, accessed 5 Dec. 2026. Public record. |
+| `ShousonChow/images/plate_gn573.png` | the Gazette notice of 22 Oct. 1926 in full (G.N. 573: the King's approval of the Executive Council appointment, five years from 9 July 1926) — 1 box, 3 lines | https://hkintexts.histsyn.com/image-page/1457849 | *Hong Kong Government Gazette*, 22 Oct. 1926; hkintexts image series, accessed 5 Dec. 2026. Public record. |
+| `ShousonChow/images/plate_ksyp1931_hill.png` | the police-court item of 4 July 1931 (column crop): the body column with 周壽臣山 boxed — 1 box, 4 characters (cells 13–16) | https://hkintexts.histsyn.com/image-page/443315 | *Kung Sheung Yat Po* (工商日報), 4 July 1931, p. 11; hkintexts image series, accessed 5 Dec. 2026. Public record. |
+| `ShousonChow/images/plate_ksyp1959_obit.png` | the obituary headline columns of 24 Jan. 1959 (column crop, vertical right-to-left) with 享壽九十九歲 boxed — 1 box, 6 characters | https://hkintexts.histsyn.com/image-page/515639 | *Kung Sheung Yat Po* (工商日報), 24 Jan. 1959, p. 5; hkintexts image series, accessed 5 Dec. 2026. Public record. |

@@ -1,0 +1,10 @@
+{
+  "plate": "p2_engine_crop.jpg",
+  "source": "image-page/1447507 (Hongkong Government Gazette, 19 April 1856, p. 32, the Western Market fire's engine list)",
+  "painted": "2026-12-06",
+  "boxes": [
+    {"phrase": "owned by Tam Achoy.", "unit": "lines", "chars": 1,
+     "box": [476, 859, 742, 895],
+     "note": "the ownership clause of the first private engine in the list"}
+  ]
+}

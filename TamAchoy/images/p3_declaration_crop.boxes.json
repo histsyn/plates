@@ -1,0 +1,13 @@
+{
+  "plate": "p3_declaration_crop.jpg",
+  "source": "image-page/1447545 (Hongkong Government Gazette, 19 April 1856, p. 70, the bilingual declaration of Tam Achoy and Ch'un Shing)",
+  "painted": "2026-12-07",
+  "boxes": [
+    {"phrase": "譚才陳盛", "unit": "characters", "chars": 4,
+     "box": [107, 747, 164, 913],
+     "note": "the Chinese signature column: the two declarants' names, four characters, vertical"},
+    {"phrase": "TAM ACHOY. CH'UN SHING.", "unit": "lines", "chars": 2,
+     "box": [383, 1582, 572, 1645],
+     "note": "the English signature block: the same two declarants in Latin script"}
+  ]
+}

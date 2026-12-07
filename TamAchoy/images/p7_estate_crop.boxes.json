@@ -1,0 +1,19 @@
+{
+  "plate": "p7_estate_crop.jpg",
+  "source": "image-page/1201345 (China Mail, 4 October 1887, p. 3, the estate retrospective)",
+  "painted": "2026-12-07",
+  "boxes": [
+    {"phrase": "four concubines. The estate was a very large one, but unfortunately owing to the great fire which occurred in 1867 it was burdened", "unit": "lines", "chars": 3,
+     "box": [36, 177, 440, 242],
+     "note": "the family structure and the 1867 fire's burden on the estate"},
+    {"phrase": "purchased by the late Mr Henry Caldwell about the year 1870 for $40,000, and that", "unit": "lines", "chars": 2,
+     "box": [36, 1129, 440, 1174],
+     "note": "the Caldwell purchase: the estate's own dating of it to about 1870"},
+    {"phrase": "instituted in September 1879, nine years after the death of the testator, and that", "unit": "lines", "chars": 2,
+     "box": [36, 1352, 440, 1405],
+     "note": "the suit counted back nine years from the death: a second internal corroboration of 1870"},
+    {"phrase": "only covered a period from January 1876 to November 1879.", "unit": "lines", "chars": 2,
+     "box": [36, 1934, 440, 1981],
+     "note": "the accounting period the Registrar's certificate rested on"}
+  ]
+}

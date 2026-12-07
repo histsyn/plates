@@ -1,0 +1,13 @@
+{
+  "plate": "p6_supreme_crop.jpg",
+  "source": "image-page/1201345 (China Mail, 4 October 1887, p. 3, TAM KOONG PING v. TAM MO SUN)",
+  "painted": "2026-12-07",
+  "boxes": [
+    {"phrase": "TAM KOONG PING v. TAM MO SUN", "unit": "lines", "chars": 1,
+     "box": [178, 194, 508, 214],
+     "note": "the case caption over the Acting Chief Justice's sitting of Tuesday, Oct. 4"},
+    {"phrase": "Achoy died in Jan. 1870, and his", "unit": "lines", "chars": 1,
+     "box": [145, 565, 578, 600],
+     "note": "the counsel's statement of the death date: the contemporary legal witness"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "plate": "p4_probate_crop.jpg",
+  "source": "image-page/1453393 (Hongkong Government Gazette, 1871, the calendar of probates and administrations)",
+  "painted": "2026-12-07",
+  "boxes": [
+    {"phrase": "Tam Achoy,", "unit": "lines", "chars": 1,
+     "box": [78, 520, 242, 552],
+     "note": "the name cell of the probate row"},
+    {"phrase": "25th Jan., 1870", "unit": "lines", "chars": 1,
+     "box": [478, 520, 664, 553],
+     "note": "the date-of-death cell: the contemporary witness for 25 January 1870"}
+  ]
+}

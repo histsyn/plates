@@ -1,0 +1,13 @@
+{
+  "plate": "p5_firmrow_crop.jpg",
+  "source": "image-page/896399 (Directory and Chronicle for 1867, p. 38A, the Bonham Strand firms list; cut from the deskewed leaf dc1867_p48_deskewed.jpg)",
+  "painted": "2026-12-07",
+  "boxes": [
+    {"phrase": "譚才", "unit": "characters", "chars": 2,
+     "box": [325, 91, 407, 132],
+     "note": "the firm head's Chinese name, two characters"},
+    {"phrase": "Tam a tsoi,", "unit": "lines", "chars": 1,
+     "box": [286, 137, 401, 162],
+     "note": "the romanization in the English line beneath: the scan reading (the text series' 'Tam a tsu' rejected, rule 3)"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "plate": "p1_affidavit.jpg",
+  "source": "img-2956388 (CO 129/078, p. 197, the sworn affidavit annexed to despatch No. 115)",
+  "painted": "2026-12-06",
+  "boxes": [
+    {"phrase": "譚亞才", "unit": "characters", "chars": 3,
+     "box": [925, 465, 1040, 700],
+     "note": "the deponent's signed Chinese name, three characters, vertical"},
+    {"phrase": "the Deponent Tam achoy", "unit": "lines", "chars": 1,
+     "box": [245, 680, 860, 775],
+     "note": "the jurat line naming the deponent in Latin script"}
+  ]
+}

@@ -1,0 +1,14 @@
+{
+ "boxes": [
+  {
+   "phrase": "Fuk Tsun Street.",
+   "unit": "lines",
+   "chars": 1
+  },
+  {
+   "phrase": "福全街",
+   "unit": "characters",
+   "chars": 3
+  }
+ ]
+}

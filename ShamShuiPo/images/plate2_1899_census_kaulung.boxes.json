@@ -1,0 +1,24 @@
+{
+ "boxes": [
+  {
+   "phrase": "Kau lung tsa... 350",
+   "unit": "lines",
+   "chars": 1
+  },
+  {
+   "phrase": "Sham shui po.... 1,500",
+   "unit": "lines",
+   "chars": 1
+  },
+  {
+   "phrase": "Pak shü leong ... 20",
+   "unit": "lines",
+   "chars": 1
+  },
+  {
+   "phrase": "Cheung sha wan 500",
+   "unit": "lines",
+   "chars": 1
+  }
+ ]
+}

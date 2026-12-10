@@ -680,3 +680,18 @@ gate record and manifest live in the thread's `Posted/KowloonWharf1886/images/RE
 All seven plates were eye-read at their final delivered bytes during the §6B pass of
 8 December 2026 (phrase-level verdicts against the painter's `.boxes.json` records; the
 gate record and manifest live in the thread's `ShamShuiPo/images/README.md`).
+
+## NgHonTsz — 伍漢墀 Ng Hon-tsz (1876–1923): from the Yuen Fat Hong to the Legislative Council
+
+| file | what it shows | source | credit / licence |
+|---|---|---|---|
+| `NgHonTsz/images/plate1_gn261_appointment.png` | Gazette masthead and the Council appointment notice of 7 June 1922: "THE HONGKONG GOVERNMENT GAZETTE, JUNE 9, 1922." / "No. 261.—His Excellency the Governor has been pleased to appoint, provisionally and subject to His Majesty's pleasure, Mr. NG HON-TSZ to be an Unofficial Member of the Legislative Council vice the late Honourable Mr. LAU CHÜ-PAK, with effect from this date." / "7th June, 1922." (3 boxes) | https://hkintexts.histsyn.com/image-page/1513878 | *Hong Kong Government Gazette*, 9 June 1922, G.N. 261; hkintexts image series, accessed 9 Dec. 2026. Public record. |
+| `NgHonTsz/images/plate2_bluebook1922_return.png` | Blue Book 1922, p. 89 — the two header cells and his row in the Legislative Council return with the footnote that explains the seat: "The Honourable Mr. Ng Hon-tsz. (8) 7th June, 1922. 14th Sept., 1922. Do. Justice of the Peace." / "(8) Hon. Mr. Ng Hon-tsz appointed a member on the death of the late Mr. Lau Chu-pak on the 7th June." (4 boxes) | https://hkintexts.histsyn.com/image-page/2201926 | *Blue Book* (Hong Kong), 1922, p. 89; hkintexts image series, accessed 9 Dec. 2026. Public record. |
+| `NgHonTsz/images/plate3_chinamail_obituary.png` | *China Mail* obituary column, 12 April 1923 (column crop): "OBITUARY. MR. NG HON-TSZ. SUDDEN DEATH YESTERDAY;" / the Caine Road death lines / "his age being 47 …" (3 boxes) | https://hkintexts.histsyn.com/image-page/2293675 | *China Mail* (德臣西報), 12 Apr. 1923; hkintexts image series, accessed 9 Dec. 2026. Public record. |
+| `NgHonTsz/images/plate4_chinamail_funeral.png` | *China Mail* funeral report, 18 April 1923 (column crop, four bands): headline / lead paragraph / the King's Regiment Band's Chopin "Funeral March" and "Dead March" in Saul / the Governor's and Colonial Secretary's wreaths and the Chamber's half-mast flag (4 boxes) | https://hkintexts.histsyn.com/image-page/2293739 | *China Mail* (德臣西報), 18 Apr. 1923; hkintexts image series, accessed 9 Dec. 2026. Public record. |
+| `NgHonTsz/images/plate5_gaz1911_pairing.png` | Gazette, 28 April 1911, G.N. 110 — the University Court notice and the two Chinese rows that pair the name forms: "d LAU CHÜ PAK (伯鑄劉)." / "g NG HON TSZ (墀漢伍)." (4 boxes) | https://hkintexts.histsyn.com/image-page/1481231 | *Hong Kong Government Gazette*, 28 Apr. 1911; hkintexts image series, accessed 9 Dec. 2026. Public record. |
+| `NgHonTsz/images/plate6_epitaph_portrait.png` | 《香港華籍名人墓銘集（港島篇）》 p. 60 — the photographic portrait captioned 「伍漢墀先生」 and the biographical head's date line 「卒年：1923年4月11日（香港）」 (2 boxes) | https://hkintexts.histsyn.com/image-page/3807925 | 《香港華籍名人墓銘集（港島篇）》, p. 60 (modern compilation of period texts); hkintexts image series, accessed 9 Dec. 2026. |
+
+All six plates were eye-read at their final delivered bytes during the §6B pass of
+9 December 2026 (phrase-level verdicts against the painter's `.boxes.json` records; the
+gate record and manifest live in the thread's `NgHonTsz/images/README.md`).

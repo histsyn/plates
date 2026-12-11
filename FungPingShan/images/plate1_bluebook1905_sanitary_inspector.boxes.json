@@ -1,0 +1,17 @@
+{
+ "boxes": [
+  {
+   "phrase": "Fung Ping Shan | 14th July, 1905 | The Governor, by C.S.O. No. 5187 of 1905",
+   "unit": "lines",
+   "chars": 2,
+   "rect_source": [
+    495,
+    1581,
+    1255,
+    1639
+   ],
+   "edge_band": 4,
+   "source_scan": "scan_bluebook1905-p260-sanitary-staff.png"
+  }
+ ]
+}

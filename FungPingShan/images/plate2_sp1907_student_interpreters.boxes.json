@@ -1,0 +1,30 @@
+{
+ "boxes": [
+  {
+   "phrase": "Student Interpreters.",
+   "unit": "lines",
+   "chars": 1,
+   "rect_source": [
+    708,
+    325,
+    1044,
+    362
+   ],
+   "edge_band": 3,
+   "source_scan": "scan_sp1907-p755-student-interpreters.png"
+  },
+  {
+   "phrase": "Fung Ping Shan",
+   "unit": "lines",
+   "chars": 1,
+   "rect_source": [
+    160,
+    808,
+    410,
+    842
+   ],
+   "edge_band": 3,
+   "source_scan": "scan_sp1907-p755-student-interpreters.png"
+  }
+ ]
+}

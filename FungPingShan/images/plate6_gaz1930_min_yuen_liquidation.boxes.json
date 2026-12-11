@@ -1,0 +1,17 @@
+{
+ "boxes": [
+  {
+   "phrase": "FUNG PING SHAN",
+   "unit": "lines",
+   "chars": 1,
+   "rect_source": [
+    870,
+    2017,
+    1120,
+    2045
+   ],
+   "edge_band": 3,
+   "source_scan": "scan_gaz1930-supp-p777-min-yuen.png"
+  }
+ ]
+}

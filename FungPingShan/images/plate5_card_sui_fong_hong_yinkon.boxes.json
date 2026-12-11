@@ -1,0 +1,17 @@
+{
+ "boxes": [
+  {
+   "phrase": "Fung Ping Shan, proprietor of Sui Fong Hong and also Yinkon Bank",
+   "unit": "lines",
+   "chars": 2,
+   "rect_source": [
+    38,
+    46,
+    505,
+    79
+   ],
+   "edge_band": 2,
+   "source_scan": "scan_card-yinkon-sui-fong-hong.png"
+  }
+ ]
+}

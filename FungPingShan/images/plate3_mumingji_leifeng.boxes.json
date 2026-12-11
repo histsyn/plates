@@ -1,0 +1,30 @@
+{
+ "boxes": [
+  {
+   "phrase": "卒年：一九三一年八月二日",
+   "unit": "characters",
+   "chars": 12,
+   "rect_source": [
+    376,
+    44,
+    404,
+    202
+   ],
+   "edge_band": 2,
+   "source_scan": "scan_mumingji-p70.png"
+  },
+  {
+   "phrase": "馮平山",
+   "unit": "characters",
+   "chars": 3,
+   "rect_source": [
+    450,
+    44,
+    478,
+    108
+   ],
+   "edge_band": 2,
+   "source_scan": "scan_mumingji-p70.png"
+  }
+ ]
+}

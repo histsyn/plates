@@ -1,0 +1,40 @@
+{
+ "boxes": [
+  {
+   "rect": [
+    50,
+    304,
+    1620,
+    355
+   ],
+   "phrase": "gements for carrying into effect the conditions of the recent Sale of Land at Show-ke-wan ; that is to",
+   "unit": "line",
+   "chars": 1,
+   "count": 1
+  },
+  {
+   "rect": [
+    1414,
+    744,
+    1587,
+    1320
+   ],
+   "phrase": "大英香港經歷司馬爲曉諭筲箕灣各地段",
+   "unit": "characters",
+   "chars": 17,
+   "count": 17
+  },
+  {
+   "rect": [
+    1217,
+    841,
+    1320,
+    1319
+   ],
+   "phrase": "爾等在筲箕灣洲所",
+   "unit": "characters",
+   "chars": 8,
+   "count": 8
+  }
+ ]
+}

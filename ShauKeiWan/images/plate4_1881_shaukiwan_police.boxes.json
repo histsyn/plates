@@ -1,0 +1,28 @@
+{
+ "boxes": [
+  {
+   "rect": [
+    139,
+    817,
+    882,
+    927
+   ],
+   "phrase": "noon of Tuesday, the 29th March, for repairing, painting, colouring, lime-whiting, &c. the Shau- ki-wán Police Station, out-offices, &c.",
+   "unit": "line",
+   "chars": 3,
+   "count": 3
+  },
+  {
+   "rect": [
+    1483,
+    782,
+    1578,
+    1521
+   ],
+   "phrase": "筲箕灣差館外屋修葺油漆粉飾掃白灰水",
+   "unit": "characters",
+   "chars": 17,
+   "count": 17
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "boxes": [
+  {
+   "rect": [
+    153,
+    250,
+    1628,
+    332
+   ],
+   "phrase": "No. S. 226.—It is hereby notified that sealed tenders in triplicate, which should be clearly marked \"Tender for Limnewashing in Victoria\", will be received at the",
+   "unit": "line",
+   "chars": 2,
+   "count": 2
+  },
+  {
+   "rect": [
+    156,
+    439,
+    1625,
+    482
+   ],
+   "phrase": "Mui, Whitfield, Quarry Bay, Sai Wan Ho and Shaukiwan as far as the Tin Hau Temple),",
+   "unit": "line",
+   "chars": 1,
+   "count": 1
+  },
+  {
+   "rect": [
+    1131,
+    1544,
+    1303,
+    2793
+   ],
+   "phrase": "利城及黃泥涌大坑銅鑼灣七姊妹威非路鰂魚涌西灣河及筲箕灣各村落至天后廟爲界以一年爲期由本年十月號起至明年九月三",
+   "unit": "characters",
+   "chars": 54,
+   "count": 54
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "boxes": [
+  {
+   "rect": [
+    155,
+    486,
+    1180,
+    509
+   ],
+   "phrase": "Show-ke-wan, a, ... 1,612 ... 508 ... 326 ... 205 ... 2,771 ... 46",
+   "unit": "line",
+   "chars": 1,
+   "count": 1
+  },
+  {
+   "rect": [
+    175,
+    801,
+    1145,
+    824
+   ],
+   "phrase": "a Show-ke-wan includes Hoong-heong-loo, Tsut-chee-moor, Pak-shui-wan, Ngo-yan-wan, and Wong-kok-tsu.",
+   "unit": "line",
+   "chars": 1,
+   "count": 1
+  }
+ ]
+}

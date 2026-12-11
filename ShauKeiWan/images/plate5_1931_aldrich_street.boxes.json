@@ -1,0 +1,40 @@
+{
+ "boxes": [
+  {
+   "rect": [
+    987,
+    1430,
+    1254,
+    1473
+   ],
+   "phrase": "Aldrich Street.",
+   "unit": "line",
+   "chars": 1,
+   "count": 1
+  },
+  {
+   "rect": [
+    1322,
+    1409,
+    1594,
+    1501
+   ],
+   "phrase": "愛秩序街",
+   "unit": "characters",
+   "chars": 4,
+   "count": 4
+  },
+  {
+   "rect": [
+    190,
+    1508,
+    938,
+    1543
+   ],
+   "phrase": "Street off Shaukiwan Road, commencing at",
+   "unit": "line",
+   "chars": 1,
+   "count": 1
+  }
+ ]
+}

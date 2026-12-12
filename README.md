@@ -724,3 +724,18 @@ gate record and manifest live in the thread's `KingsCollege1926/images/README.md
 All five plates were eye-read at their final delivered bytes during the §6B pass of
 10–11 December 2026 (phrase-level verdicts against the painter's `.boxes.json` records;
 the gate record and manifest live in the thread's `ShauKeiWan/images/README.md`).
+
+## Maryknoll1925 — 瑪利諾修院學校 Maryknoll Convent School (1925–1941): the Austin Road convent, the building at Waterloo Road and Boundary Street, and a founding date the period record does not carry
+
+| file | what it shows | source | credit / licence |
+|---|---|---|---|
+| `Maryknoll1925/images/dc1925_p1119_sisters.jpg` | Directory & Chronicle 1925, printed p. 1119 (paragraph crop): "House of Studies and Mission Preparation-103, Austin Road, Kowloon; Teleph. K476; Tel. Ad: Mksisters" and the roster of nine Sisters from "Sisters-Mary Paul (superioress)," to "Dominic, Comillus, Ruth, Rosalie" (2 boxes, 4 printed lines each) | https://hkintexts.histsyn.com/image-page/939650 | *Directory & Chronicle* (Hong Kong), 1925, p. 1119; hkintexts image series, accessed 12 Dec. 2026. Public record. |
+| `Maryknoll1925/images/cm1929_p7_caption.jpg` | *China Mail*, 30 Nov. 1929, p. 7 (caption crop): "MARYKNOLL CONVENT SCHOOL, KOWLOON — One of the Catholic Sisters is seen with the children of classes 10A and 10B." (1 box, 2 printed lines) | https://hkintexts.histsyn.com/image-page/2319320 | *China Mail* (德臣西報), 30 Nov. 1929, p. 7; hkintexts image series, accessed 12 Dec. 2026. Public record. |
+| `Maryknoll1925/images/co129_land_sale_p3.jpg` | CO 129/528/4, 21 Oct. 1930, p. 3 (file crop): "the Pro Vicar Apostolic in Hong Kong, the Reverend Father G. M. Spada, for an area of land at Waterloo Road, as shown coloured red on the attached plan." and "The purchase is made on behalf of the Maryknoll Sisters, who have done much good educational work in the Colony, and they propose to open a school for girls on the site." (2 boxes, 3 and 4 printed lines) | https://hkintexts.histsyn.com/image-page/4190955 | CO 129/528/4 (The National Archives, UK); hkintexts image series, accessed 12 Dec. 2026. Public record (UK Crown copyright, out of copyright). |
+| `Maryknoll1925/images/bb1936_p319_row.jpg` | Blue Book 1936, printed p. 319 (row crop): "Maryknoll Convent School, R. C. M. 365 317 365 19,726.35 …… 23,167.69" — the primary department's row; the Government contribution cell carries leader dots (1 box, 1 printed line) | https://hkintexts.histsyn.com/image-page/2209084 | *Blue Book* (Hong Kong), 1936, p. 319; hkintexts image series, accessed 12 Dec. 2026. Public record. |
+| `Maryknoll1925/images/ar1937_t4_grant.jpg` | Administrative Report 1937, Table IV, printed p. 652 (row crop): "Maryknoll Convent School | R.C.M. | 8 & Inf. | 422 | 347 | 22 | 195 | 130 | 35 | 12,145" (1 box, 1 printed line) | https://hkintexts.histsyn.com/image-page/436936 | *Annual Report on the Colony of Hong Kong for the year 1937*, Table IV; hkintexts image series, accessed 12 Dec. 2026. Public record. |
+| `Maryknoll1925/images/ksyp1939_p9_names.jpg` | Kung Sheung Daily Press (工商日報), 5 Aug. 1939, p. 9 (vertical columns): the four-character entry 「聖瑪利諾」 and the adjacent five-character entry 「聖馬利女校」 in the girls' examination list (2 boxes, 4 and 5 characters) | https://hkintexts.histsyn.com/image-page/473726 | 工商日報, 5 Aug. 1939, p. 9; hkintexts image series, accessed 12 Dec. 2026. Public record. |
+
+All six plates were eye-read at their final delivered bytes during the §6B pass of
+12 December 2026 (phrase-level verdicts against the painter's `.boxes.json` records; the
+gate record and manifest live in the thread's `Maryknoll1925/images/README.md`).

@@ -1,0 +1,40 @@
+{
+ "stem": "plate6_1909_aldrich_bay_map",
+ "source": "File:Dkbkpl19.jpg (Wikimedia Commons) — Dock Book, June 1909 (British Admiralty), public domain",
+ "boxes": [
+  {
+   "phrase": "(QUARRY BAY)",
+   "unit": "line",
+   "count": 1,
+   "box": [
+    313,
+    83,
+    454,
+    109
+   ],
+   "ink_bbox": [
+    319,
+    89,
+    448,
+    103
+   ]
+  },
+  {
+   "phrase": "ALDRICH BAY",
+   "unit": "line",
+   "count": 2,
+   "box": [
+    499,
+    498,
+    636,
+    573
+   ],
+   "ink_bbox": [
+    505,
+    504,
+    630,
+    567
+   ]
+  }
+ ]
+}

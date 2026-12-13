@@ -1,0 +1,134 @@
+{
+  "stem": "plate_ksyp1928_tungwah",
+  "source_file": "mmis/ksyp/1920-images/1928-01-13/0006_2248217_NPKS19280113_01_0006_png.png",
+  "source_image_size": [
+    3502,
+    4788
+  ],
+  "crop_box_in_source": [
+    675,
+    885,
+    1040,
+    1605
+  ],
+  "scale": 3,
+  "banner_px": 36,
+  "output_size": [
+    1095,
+    2160
+  ],
+  "boxes": [
+    {
+      "label": "notice_head",
+      "box_in_source": [
+        735.0,
+        997.0,
+        808.0,
+        1480.0
+      ],
+      "box_in_crop": [
+        180.0,
+        372.0,
+        399.0,
+        1821.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "notice_title",
+      "box_in_source": [
+        931.0,
+        1043.0,
+        1019.0,
+        1426.0
+      ],
+      "box_in_crop": [
+        768.0,
+        510.0,
+        1032.0,
+        1659.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "shou_zongli",
+      "box_in_source": [
+        827.0,
+        926.0,
+        880.0,
+        1062.0
+      ],
+      "box_in_crop": [
+        456.0,
+        159.0,
+        615.0,
+        567.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "tang_1",
+      "box_in_source": [
+        861.0,
+        925.0,
+        920.0,
+        1104.0
+      ],
+      "box_in_crop": [
+        558.0,
+        156.0,
+        735.0,
+        693.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "tang_duty",
+      "box_in_source": [
+        782.0,
+        962.0,
+        844.0,
+        1372.0
+      ],
+      "box_in_crop": [
+        321.0,
+        267.0,
+        507.0,
+        1497.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "election_date",
+      "box_in_source": [
+        891.0,
+        962.0,
+        960.0,
+        1564.0
+      ],
+      "box_in_crop": [
+        648.0,
+        267.0,
+        855.0,
+        2073.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "tang_2",
+      "box_in_source": [
+        705.0,
+        920.0,
+        772.0,
+        1099.0
+      ],
+      "box_in_crop": [
+        90.0,
+        141.0,
+        291.0,
+        678.0
+      ],
+      "chars": null
+    }
+  ]
+}

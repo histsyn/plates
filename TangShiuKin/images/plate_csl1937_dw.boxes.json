@@ -1,0 +1,198 @@
+{
+  "stem": "plate_csl1937_dw",
+  "source_file": "hku/dept_reports/images/hong_kong_colonial_secretariat_civil_service_list/1937/c71-c5_1937/page_0015.png",
+  "source_image_size": [
+    1800,
+    2330
+  ],
+  "crop_box_in_source": [
+    290,
+    80,
+    1430,
+    1930
+  ],
+  "scale": 2,
+  "banner_px": 61,
+  "output_size": [
+    2280,
+    3700
+  ],
+  "boxes": [
+    {
+      "label": "heading_en",
+      "box_in_source": [
+        574.0,
+        173.0,
+        1215.0,
+        218.0
+      ],
+      "box_in_crop": [
+        568.0,
+        247.0,
+        1850.0,
+        337.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "heading_zh",
+      "box_in_source": [
+        671.0,
+        254.0,
+        1135.0,
+        315.0
+      ],
+      "box_in_crop": [
+        762.0,
+        409.0,
+        1690.0,
+        531.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "heading_appt",
+      "box_in_source": [
+        660.0,
+        332.0,
+        1133.0,
+        376.0
+      ],
+      "box_in_crop": [
+        740.0,
+        565.0,
+        1686.0,
+        653.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "hdr_name",
+      "box_in_source": [
+        651.0,
+        470.0,
+        753.0,
+        502.0
+      ],
+      "box_in_crop": [
+        722.0,
+        841.0,
+        926.0,
+        905.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "hdr_date",
+      "box_in_source": [
+        1125.0,
+        467.0,
+        1471.0,
+        509.0
+      ],
+      "box_in_crop": [
+        1670.0,
+        835.0,
+        2362.0,
+        919.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "row_above_en",
+      "box_in_source": [
+        330.0,
+        1597.0,
+        778.0,
+        1637.0
+      ],
+      "box_in_crop": [
+        80.0,
+        3095.0,
+        976.0,
+        3175.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "row_above_zh",
+      "box_in_source": [
+        906.0,
+        1584.0,
+        1082.0,
+        1649.0
+      ],
+      "box_in_crop": [
+        1232.0,
+        3069.0,
+        1584.0,
+        3199.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "row_above_date",
+      "box_in_source": [
+        1197.0,
+        1593.0,
+        1393.0,
+        1627.0
+      ],
+      "box_in_crop": [
+        1814.0,
+        3087.0,
+        2206.0,
+        3155.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "tang_en",
+      "box_in_source": [
+        330.0,
+        1684.0,
+        808.0,
+        1726.0
+      ],
+      "box_in_crop": [
+        80.0,
+        3269.0,
+        1036.0,
+        3353.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "tang_zh",
+      "box_in_source": [
+        909.0,
+        1670.0,
+        1086.0,
+        1735.0
+      ],
+      "box_in_crop": [
+        1238.0,
+        3241.0,
+        1592.0,
+        3371.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "tang_do",
+      "box_in_source": [
+        1270.0,
+        1680.0,
+        1326.0,
+        1713.0
+      ],
+      "box_in_crop": [
+        1960.0,
+        3261.0,
+        2072.0,
+        3327.0
+      ],
+      "chars": null
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "stem": "plate_ksyp1932_plk",
+  "source_file": "mmis/ksyp/1930-images/1932-04-09/0010_2264204_NPKS19320409_01_0010_png.png",
+  "source_image_size": [
+    3431,
+    4887
+  ],
+  "crop_box_in_source": [
+    655,
+    1345,
+    995,
+    2295
+  ],
+  "scale": 2,
+  "banner_px": 31,
+  "output_size": [
+    680,
+    1900
+  ],
+  "boxes": [
+    {
+      "label": "headline_1",
+      "box_in_source": [
+        828.0,
+        1396.0,
+        959.0,
+        2261.0
+      ],
+      "box_in_crop": [
+        346.0,
+        133.0,
+        608.0,
+        1863.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "headline_2",
+      "box_in_source": [
+        688.0,
+        1472.0,
+        793.0,
+        2197.0
+      ],
+      "box_in_crop": [
+        66.0,
+        285.0,
+        276.0,
+        1735.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "headline_3",
+      "box_in_source": [
+        757.0,
+        1478.0,
+        863.0,
+        2193.0
+      ],
+      "box_in_crop": [
+        204.0,
+        297.0,
+        416.0,
+        1727.0
+      ],
+      "chars": null
+    }
+  ]
+}

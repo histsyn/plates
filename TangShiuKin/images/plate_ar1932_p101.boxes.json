@@ -1,0 +1,70 @@
+{
+  "stem": "plate_ar1932_p101",
+  "source_file": "hku/administrative-reports-1879-1939/1932/2514tw245/page_0101.png",
+  "source_image_size": [
+    1800,
+    2917
+  ],
+  "crop_box_in_source": [
+    305,
+    1925,
+    1575,
+    2077
+  ],
+  "scale": 2,
+  "banner_px": 26,
+  "output_size": [
+    2540,
+    304
+  ],
+  "boxes": [
+    {
+      "label": "para12_l1",
+      "box_in_source": [
+        407.0,
+        1950.0,
+        1555.0,
+        1990.0
+      ],
+      "box_in_crop": [
+        204.0,
+        76.0,
+        2500.0,
+        156.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "para12_l2",
+      "box_in_source": [
+        324.0,
+        1991.0,
+        1556.0,
+        2033.0
+      ],
+      "box_in_crop": [
+        38.0,
+        158.0,
+        2502.0,
+        242.0
+      ],
+      "chars": null
+    },
+    {
+      "label": "para12_l3",
+      "box_in_source": [
+        323.0,
+        2036.0,
+        1554.0,
+        2076.0
+      ],
+      "box_in_crop": [
+        36.0,
+        248.0,
+        2498.0,
+        328.0
+      ],
+      "chars": null
+    }
+  ]
+}

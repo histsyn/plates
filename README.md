@@ -756,3 +756,17 @@ The AR 1932 boxes were re-derived from the page's own ink: the OCR boxes on this
 series sit ~19 px below the printed lines. All four are pre-1941 government or
 newspaper publications, in the public domain; no modern photograph was used — no
 verified likeness of the subject was located, so the thread runs no portrait.
+
+## TsoiTsan — 蔡贊 Ts'oi Tsán (d. 1904): One Signature, Three Spellings
+
+| file | what it shows | source | credit / licence |
+|---|---|---|---|
+| `plate_gaz1879_application_reply.jpg` | Gazette reply to the 1878 licence application, Chinese column and English addressee line naming both applicants | Hong Kong Government Gazette, 17 Sept. 1879, printed p. 542 | Public record (1879 Gazette), accessed 14 Dec. 2026. |
+| `plate_cm1905_executrix_notice.jpg` | Executrix notice pairing TSOI CHAN with 蔡贊 and naming Tsoi Ho-shi 蔡何氏 | China Mail, 10 Aug. 1905, p. 1 (notice dated 5 Aug. 1905) | Public record (1905 newspaper), accessed 14 Dec. 2026. |
+| `plate_gaz1881_address_pair.jpg` | 1881 congratulatory-address signature list, Latin and Chinese names on one entry | Hong Kong Government Gazette, 23 Apr. 1881, printed p. 276 | Public record (1881 Gazette), accessed 14 Dec. 2026. |
+| `plate_co129_1895_signatories.jpg` | Three Chinese signatures on the 1895 memorial against Ordinance No. 15 of 1894 | CO 129/266, image p. 384 | Colonial Office Hong Kong records, 1895; accessed 14 Dec. 2026. |
+| `plate_co129_1872_memorial.jpg` | Closing column and signature of the 1872 farewell memorial | CO 129/160, image p. 282 | Colonial Office Hong Kong records, 1872; accessed 14 Dec. 2026. |
+| `photo_macdonnell.jpg` | Sir Richard Graves MacDonnell, bust-length portrait, c. 1860 | State Library of South Australia B 3655, via Wikimedia Commons File:Richard_Graves_MacDonnell.jpg | Public domain; accessed 14 Dec. 2026. |
+| `photo_thomson_bonham1869_a.jpg` | Bonham Strand dressed with festival awnings, 1869 | John Thomson; Wellcome Collection 18640i (L0055569), via Wikimedia Commons | CC BY 4.0; accessed 14 Dec. 2026. |
+| `photo_thomson_bonham1869_b.jpg` | Bonham Strand shopfront street with decorated hanging signs, 1869 | John Thomson; Wellcome Collection 18636i (L0055561), via Wikimedia Commons | CC BY 4.0; accessed 14 Dec. 2026. |
+| `ig_cover.jpg` | Instagram/Threads cover (1080x1350) made from photo_thomson_bonham1869_a.jpg with title text | Derived from the Thomson photograph above | CC BY 4.0 (same credit); title added 14 Dec. 2026. |
